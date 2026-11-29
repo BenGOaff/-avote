@@ -14,10 +14,11 @@
   "eric-zemmour": 2,
   "bruno-retailleau": 4,
   "delphine-batho": 1,
-  "nicolas-dupont-aignan": 2,
+  "nicolas-dupont-aignan": 3,
   "anasse-kazib": 2,
   "jean-francois-legendre": 1,
-  "xavier-bertrand": 1
+  "xavier-bertrand": 1,
+  "nathalie-arthaud": 1
  },
  "items": {
   "20261009-2136-primaire-de-la-gauche-cyberattaque-sur-la-platefor": "2026-10-10T10:30:53.306Z",
@@ -121,14 +122,10 @@
   "eur-09-fracture": "2026-11-27T16:58:15.653Z",
   "eur-05-pour-alliance": "2026-11-28T00:14:27.900Z",
   "tra-13-contre": "2026-11-28T15:48:57.928Z",
-  "20261129-1527-affaire-libyenne-la-cour-d-appel-de-paris-rend-lun": "2026-11-29T15:51:18.867Z"
+  "20261129-1527-affaire-libyenne-la-cour-d-appel-de-paris-rend-lun": "2026-11-29T15:51:18.867Z",
+  "eur-07-contre-alliance": "2026-11-29T22:53:17.580Z"
  },
  "seen": [
-  "20261009-2136-presidentielle-2027-gilles-platret-maire-de-chalon",
-  "20261009-2136-primaire-de-la-gauche-cyberattaque-sur-la-platefor",
-  "20261009-2136-remplacements-d-enseignants-le-ministre-geffray-an",
-  "2026-10-08-comment-voter",
-  "2026-10-10-lire-un-sondage",
   "20261010-1030-budget-2027-la-partie-recettes-rejetee-en-commissi",
   "20261010-1030-loi-integrale-contre-les-violences-sexuelles-l-ass",
   "20261010-1030-mobilisation-lyceenne-le-monde-denonce-un-recours",
@@ -623,7 +620,12 @@
   "20261008-2201-lycees-edouard-geffray-annonce-un-plan-d-urgence-c",
   "20261009-1307-budget-2027-la-commission-des-finances-alourdit-la",
   "2026-10-08-parrainages-500-signatures",
-  "2026-10-08-vote-blanc"
+  "2026-10-08-vote-blanc",
+  "20261009-1307-edouard-philippe-propose-une-allocation-familiale",
+  "20261009-1307-mediapart-affirme-relier-le-compte-twitter-officie",
+  "20261009-2136-bardella-affirme-n-avoir-pas-de-compte-facebook-se",
+  "20261009-2136-budget-2027-la-commission-des-finances-rejette-lar",
+  "20261009-2136-loi-integrale-l-assemblee-finit-l-examen-vote-mard"
  ],
- "rdv": 33
+ "rdv": 34
 }
