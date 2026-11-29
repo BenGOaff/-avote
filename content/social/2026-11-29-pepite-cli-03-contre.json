@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-29-pepite-cli-03-contre",
+  "at": "2026-11-29T15:51:18.867Z",
+  "kind": "pepite",
+  "card": {
+    "kicker": "SEULE CONTRE NEUF",
+    "title": "Pesticides : Marine Le Pen, seule nettement contre face à 9 candidats à la présidentielle",
+    "line": "Sur 16 candidats à la présidentielle qui se sont prononcés, un seul est nettement contre cette affirmation du test.",
+    "actor": "marine-le-pen",
+    "quote": "Pas d’interdiction de produits phytosanitaires existant sans alternatives efficaces",
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Réduire les pesticides, même si ça fait grimper les coûts de production ? Parmi les candidats à la présidentielle, Marine Le Pen est la seule nettement contre. Neuf sont nettement pour. Tu te ranges avec qui ?",
+    "linkedin": "Pesticides : sur 16 candidats à la présidentielle, Marine Le Pen est la seule nettement contre la réduction de leur usage, même au prix de coûts de production plus élevés.\n\nL'affirmation soumise dans le test est la suivante : « L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production. » Seize candidats se sont prononcés. Neuf sont nettement pour. Marine Le Pen est nettement contre.\n\nSur son site de campagne, elle écrit : « Pas d’interdiction de produits phytosanitaires existant sans alternatives efficaces ».\n\nLa question du coût pour les exploitations se pose dans la phrase même du test. Faut-il accepter de payer plus pour utiliser moins de pesticides ?\n\n#presidentielle2027 #pesticides",
+    "facebook": "Réduire l'usage des pesticides en agriculture, même si cela augmente certains coûts de production : sur 16 candidats à la présidentielle qui se sont prononcés, neuf sont nettement pour et Marine Le Pen est la seule nettement contre. Toi, tu accepterais de payer plus pour qu'on en utilise moins ? Le test est sur çavote.fr",
+    "instagram": "Pesticides : Marine Le Pen seule nettement contre, 9 candidats pour\nL'affirmation du test : réduire l'usage des pesticides en agriculture, même si cela augmente certains coûts de production.\nSur 16 candidats à la présidentielle qui se sont prononcés, Marine Le Pen est la seule nettement contre.\nNeuf sont nettement pour.\nSa phrase, sur son site de campagne : « Pas d’interdiction de produits phytosanitaires existant sans alternatives efficaces ».\nEt toi, tu réduis les pesticides si ça coûte plus cher ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #pesticides #agriculture"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test",
+  "source": {
+    "publisher": "Site de campagne de Marine Le Pen (mlafrance.fr)",
+    "url": "https://mlafrance.fr/pdfs/projet-l-agriculture.pdf",
+    "title": "Projet de Marine Le Pen : l’agriculture",
+    "quote": "Pas d’interdiction de produits phytosanitaires existant sans alternatives efficaces",
+    "who": "Marine Le Pen"
+  }
+}
