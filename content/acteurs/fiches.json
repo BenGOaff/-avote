@@ -201,5 +201,12 @@
     "basedOn": "live-202611020943",
     "generatedAt": "2026-11-02T09:44:06.048Z",
     "model": "claude-sonnet-5-5"
+  },
+  "raphael-glucksman": {
+    "analysis": "Sur les revenus, les positions vont vers un SMIC qui augmente plus vite et une baisse des cotisations et de la CSG pour les salariés, avec un gain de revenu disponible « sous réserve d'éligibilité ». À l'école, un plan associe rémunération des enseignants, moins d'élèves par classe en primaire et rénovation du bâti. Le service national obligatoire de dix mois est soutenu sans réserve. Sur la défense, la hausse des dépenses est jugée « nécessaire », avec un emprunt commun européen et une aide militaire à l'Ukraine à accélérer. En sécurité, la priorité citée est « plus de policiers sur le terrain », pas « nécessairement du recrutement ». Le minimum de logements sociaux par commune est défendu. Santé, immigration, libertés, climat, agriculture et institutions : on n'a pas trouvé de position explicite.",
+    "remark": "Pour les mesures sur les revenus, le gain est présenté. Le financement n'apparaît dans aucune des pièces retenues.",
+    "basedOn": "live-202611301158",
+    "generatedAt": "2026-11-30T11:58:17.173Z",
+    "model": "claude-sonnet-5-5"
   }
 }
