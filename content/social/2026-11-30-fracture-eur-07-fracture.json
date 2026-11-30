@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-30-fracture-eur-07-fracture",
+  "at": "2026-11-30T19:43:18.673Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "ILS SE DIVISENT",
+    "title": "Aide militaire à l'Ukraine : Mélenchon et Retailleau d'un côté, Arthaud et Philippot de l'autre",
+    "line": "19 candidats se sont prononcés sur cette phrase du test : 8 nettement pour, 7 nettement contre.",
+    "yes": [
+      "edouard-philippe",
+      "gabriel-attal",
+      "bruno-retailleau",
+      "jean-luc-melenchon",
+      "marine-tondelier",
+      "delphine-batho",
+      "raphael-glucksmann",
+      "xavier-bertrand"
+    ],
+    "no": [
+      "nicolas-dupont-aignan",
+      "florian-philippot",
+      "nathalie-arthaud",
+      "anasse-kazib",
+      "selma-labib",
+      "francois-asselineau",
+      "juan-branco"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Aide militaire à l'Ukraine : Mélenchon et Retailleau sont nettement pour, Arthaud et Philippot nettement contre. Sur cette phrase du test, 19 candidats se sont prononcés. Tu te ranges avec qui ?",
+    "linkedin": "Mélenchon et Retailleau sont nettement pour. Arthaud et Philippot sont nettement contre. Le sujet : l'aide militaire à l'Ukraine.\n\nC'est l'une des affirmations du test de Ça vote ? : « La France devrait continuer à fournir une aide militaire à l'Ukraine. » 19 candidats à la présidentielle 2027 se sont prononcés.\n\n8 sont nettement pour, parmi lesquels Édouard Philippe, Gabriel Attal, Marine Tondelier, Raphaël Glucksmann et Xavier Bertrand. 7 sont nettement contre, parmi lesquels Nicolas Dupont-Aignan, Nathalie Arthaud, François Asselineau et Juan Branco.\n\nLes deux camps ne se ressemblent pas sur le reste de leur programme. Sur cette question, ils se retrouvent pourtant.\n\nSur ce sujet, qu'est-ce qui pèse le plus dans ta réponse ?\n\n#presidentielle2027",
+    "facebook": "Aide militaire à l'Ukraine : Mélenchon et Retailleau sont nettement pour, Arthaud et Philippot nettement contre. Sur cette phrase du test, 19 candidats se sont prononcés : 8 nettement pour, 7 nettement contre. Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Aide militaire à l'Ukraine : Mélenchon et Retailleau du même côté\nSur une phrase du test : « La France devrait continuer à fournir une aide militaire à l'Ukraine. »\n19 candidats se sont prononcés.\n8 sont nettement pour, dont Mélenchon, Retailleau, Philippe et Tondelier.\n7 sont nettement contre, dont Arthaud, Philippot et Dupont-Aignan.\nEt toi, tu te ranges avec qui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #ukraine #aidemilitaire"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
