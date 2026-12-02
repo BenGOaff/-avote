@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-02-pepite-cli-01-contre",
+  "at": "2026-12-02T03:32:05.409Z",
+  "kind": "pepite",
+  "card": {
+    "kicker": "SEULS CONTRE 15",
+    "title": "Nucléaire : 15 candidats pour, seuls Mélenchon et Kazib disent non",
+    "line": "18 candidats se sont prononcés sur la construction de nouveaux réacteurs. Deux sont nettement contre.",
+    "quote": "Planifier la sortie du nucléaire et abandonner les projets de nouvelles centrales",
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Nouveaux réacteurs nucléaires : 15 candidats nettement pour. Face à eux, Jean-Luc Mélenchon et Anasse Kazib, nettement contre. Tu te ranges avec qui ?",
+    "linkedin": "Nouveaux réacteurs nucléaires : 15 candidats à la présidentielle 2027 sont nettement pour. Jean-Luc Mélenchon et Anasse Kazib sont les deux seuls nettement contre.\n\nL'affirmation soumise au test : « La France devrait construire de nouveaux réacteurs nucléaires. » Au total, 18 candidats se sont prononcés.\n\nDans sa campagne de 2022, Jean-Luc Mélenchon défendait, sur melenchon.fr : « Planifier la sortie du nucléaire et abandonner les projets de nouvelles centrales ».\n\nSur l'énergie, tu te retrouves plutôt avec les 15 ou avec les deux autres ?\n\n#presidentielle2027 #nucleaire",
+    "facebook": "Sur la construction de nouveaux réacteurs nucléaires, 15 candidats à la présidentielle sont nettement pour. Jean-Luc Mélenchon et Anasse Kazib sont les deux seuls nettement contre. Au total, 18 candidats se sont prononcés. Tu te ranges avec la majorité ou avec les deux autres ? Le test est sur çavote.fr",
+    "instagram": "Nucléaire : 15 candidats pour, Mélenchon et Kazib nettement contre\nSur la construction de nouveaux réacteurs, 18 candidats se sont prononcés.\n15 sont nettement pour.\nSeuls Jean-Luc Mélenchon et Anasse Kazib sont nettement contre.\nDans sa campagne 2022, Mélenchon écrivait : « Planifier la sortie du nucléaire et abandonner les projets de nouvelles centrales ».\nTu construis de nouveaux réacteurs, toi ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #nucleaire #reacteurs"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test",
+  "source": {
+    "publisher": "melenchon.fr (campagne Jean-Luc Mélenchon 2022)",
+    "url": "https://melenchon.fr/wp-content/uploads/2022/04/programme-avenir-en-commun-abrege.pdf",
+    "title": "L'Avenir en commun – La version abrégée (programme pour l'Union populaire)",
+    "quote": "Planifier la sortie du nucléaire et abandonner les projets de nouvelles centrales",
+    "who": "Jean-Luc Mélenchon"
+  }
+}
