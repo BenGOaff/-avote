@@ -1,6 +1,6 @@
 {
   "note": "Candidatures annoncées publiquement, avant la liste officielle du Conseil constitutionnel (500 parrainages). Liste tenue à jour automatiquement par la veille : chaque entrée garde la source de l'annonce. Aucune position politique n'est déduite de cette liste.",
-  "collectedAt": "2026-11-22",
+  "collectedAt": "2026-12-02",
   "actors": [
     {
       "slug": "edouard-philippe",
@@ -220,7 +220,7 @@
       "slug": "marine-tondelier",
       "name": "Marine Tondelier",
       "party": "Les Écologistes",
-      "status": "declare",
+      "status": "retire",
       "since": "2025-10-22",
       "source": {
         "title": "La patronne des Écologistes Marine Tondelier se déclare candidate à l'élection présidentielle de 2027",
@@ -237,7 +237,14 @@
           "kind": "programme",
           "url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027"
         }
-      ]
+      ],
+      "retiredAt": "2026-12-01",
+      "retiredSource": {
+        "title": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
+        "publisher": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
+      },
+      "retiredReason": "Accord de coalition avec LFI, sous réserve du vote des adhérents"
     },
     {
       "slug": "francois-ruffin",

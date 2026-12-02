@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -313,6 +313,24 @@
       "addedBy": "veille claude-haiku-5-5"
     },
     {
+      "id": "2026-12-06-evenement-du-parti-de-giorgia-meloni-a-rome-avec",
+      "kind": "meeting",
+      "title": "Événement du parti de Giorgia Meloni à Rome avec Marine Le Pen",
+      "date": "2026-12-06",
+      "summary": "Marine Le Pen participera à un événement organisé par Fratelli d'Italia. Le déplacement est présenté comme le signe d'un rapprochement avec Giorgia Meloni.",
+      "who": [
+        "marine-le-pen"
+      ],
+      "place": "Rome",
+      "source": {
+        "title": "Pourquoi le déplacement de Marine Le Pen à Rome signe un rapprochement avec Giorgia Meloni",
+        "publisher": "LCP",
+        "url": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
+      },
+      "quote": "va se rendre dans la capitale italienne ce dimanche 6 décembre",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
       "id": "2026-12-ecologistes-vote-interne",
       "kind": "parti",
       "title": "Les Écologistes : vote des adhérents sur la candidature",
@@ -376,6 +394,25 @@
         "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/20/presidentielle-2027-marine-tondelier-estime-que-la-balle-est-dans-le-camp-de-jean-luc-melenchon_6813644_6205049.html"
       },
       "quote": "entre les 10 et 13 décembre",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2026-12-10-vote-des-adherents-des-ecologistes-sur-l-accord",
+      "kind": "parti",
+      "title": "Vote des adhérents des Écologistes sur l'accord avec LFI",
+      "date": "2026-12-10",
+      "end": "2026-12-13",
+      "summary": "Les adhérents se prononcent sur l'accord de coalition avec La France insoumise, qui prévoit le soutien à Jean-Luc Mélenchon pour la présidentielle.",
+      "who": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "source": {
+        "title": "Présidentielle 2027 : que contient l’accord « historique » conclu entre les Écologistes et LFI ?",
+        "publisher": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
+      },
+      "quote": "L'accord doit encore être validé par les adhérents du parti, du 10 au 13 décembre.",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
