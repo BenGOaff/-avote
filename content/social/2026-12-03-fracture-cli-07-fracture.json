@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-03-fracture-cli-07-fracture",
+  "at": "2026-12-03T08:13:46.924Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "STOP AUX ÉOLIENNES ?",
+    "title": "Présidentielle 2027 : faut-il arrêter de construire de nouvelles éoliennes ?",
+    "line": "Pour : Le Pen, Zemmour, Dupont-Aignan, Philippot. Contre : Mélenchon, Roussel, Glucksmann, Villepin, Becht.",
+    "yes": [
+      "marine-le-pen",
+      "eric-zemmour",
+      "nicolas-dupont-aignan",
+      "florian-philippot"
+    ],
+    "no": [
+      "jean-luc-melenchon",
+      "fabien-roussel",
+      "olivier-becht",
+      "raphael-glucksmann",
+      "dominique-de-villepin"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Présidentielle 2027 : arrêter de construire de nouvelles éoliennes ? Le Pen et Zemmour disent oui. Mélenchon et Roussel disent non. Glucksmann aussi. Toi, tu te ranges avec qui ?",
+    "linkedin": "Présidentielle 2027 : faut-il arrêter de construire de nouvelles éoliennes ? Douze candidats se sont prononcés sur cette question.\n\nL'affirmation soumise : « La France devrait arrêter de construire de nouvelles éoliennes. »\n\nQuatre candidats sont nettement pour : Marine Le Pen, Éric Zemmour, Nicolas Dupont-Aignan et Florian Philippot.\n\nCinq sont nettement contre : Jean-Luc Mélenchon, Fabien Roussel, Olivier Becht, Raphaël Glucksmann et Dominique de Villepin.\n\nIl s'agit ici des nouvelles installations, pas du parc existant.\n\nSur ce sujet, de quel côté te situes-tu, et pourquoi ?\n\n#presidentielle2027",
+    "facebook": "Présidentielle 2027 : faut-il arrêter de construire de nouvelles éoliennes ? Marine Le Pen, Éric Zemmour, Nicolas Dupont-Aignan et Florian Philippot disent oui. Jean-Luc Mélenchon, Fabien Roussel, Raphaël Glucksmann, Dominique de Villepin et Olivier Becht disent non. Et toi, tu tranches comment ? Le test est sur çavote.fr",
+    "instagram": "Présidentielle 2027 : Le Pen et Mélenchon s'opposent sur les nouvelles éoliennes\nL'affirmation : « La France devrait arrêter de construire de nouvelles éoliennes. »\nPour : Marine Le Pen, Éric Zemmour, Nicolas Dupont-Aignan, Florian Philippot.\nContre : Jean-Luc Mélenchon, Fabien Roussel, Raphaël Glucksmann, Dominique de Villepin, Olivier Becht.\nDouze candidats se sont prononcés. Tu es d'accord avec qui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #eoliennes"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
