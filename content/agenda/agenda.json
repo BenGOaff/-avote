@@ -349,6 +349,41 @@
       "addedBy": "veille claude-haiku-5-5"
     },
     {
+      "id": "2026-12-06-premier-grand-rassemblement-de-campagne-de-rapha",
+      "kind": "meeting",
+      "title": "Premier grand rassemblement de campagne de Raphaël Glucksmann",
+      "date": "2026-12-06",
+      "summary": "Premier grand meeting de campagne du candidat du PS, porte de la Villette à Paris, deux mois après sa désignation selon Libération.",
+      "who": [
+        "raphael-glucksmann"
+      ],
+      "place": "Paris",
+      "source": {
+        "title": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
+        "publisher": "Libération",
+        "url": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/"
+      },
+      "quote": "dimanche 6 décembre à Paris",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2026-12-06-franc-jeu-avec-edouard-philippe",
+      "kind": "debat",
+      "title": "Franc-Jeu avec Édouard Philippe",
+      "date": "2026-12-06",
+      "summary": "Entretien d'Édouard Philippe, candidat Horizons, avec Benjamin Duhamel dans l'émission « Franc-Jeu » de franceinfo.",
+      "who": [
+        "edouard-philippe"
+      ],
+      "source": {
+        "title": "\"Franc-Jeu\". Avec Édouard Philippe",
+        "publisher": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html"
+      },
+      "quote": "Le 6 décembre 2026, il reçoit Édouard Philippe, candidat Horizons",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
       "id": "2026-12-ecologistes-vote-interne",
       "kind": "parti",
       "title": "Les Écologistes : vote des adhérents sur la candidature",
