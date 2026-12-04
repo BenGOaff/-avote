@@ -1,6 +1,6 @@
 {
   "note": "Candidatures annoncées publiquement, avant la liste officielle du Conseil constitutionnel (500 parrainages). Liste tenue à jour automatiquement par la veille : chaque entrée garde la source de l'annonce. Aucune position politique n'est déduite de cette liste.",
-  "collectedAt": "2026-12-02",
+  "collectedAt": "2026-12-04",
   "actors": [
     {
       "slug": "edouard-philippe",
@@ -299,7 +299,7 @@
       "slug": "karim-bouamrane",
       "name": "Karim Bouamrane",
       "party": "Parti socialiste (hors primaire)",
-      "status": "declare",
+      "status": "retire",
       "since": "2026-06-09",
       "source": {
         "title": "Présidentielle 2027 : « Je suis candidat », annonce Karim Bouamrane",
@@ -312,7 +312,14 @@
           "kind": "campagne",
           "url": "https://www.karimbouamrane2027.org/"
         }
-      ]
+      ],
+      "retiredAt": "2026-12-03",
+      "retiredSource": {
+        "title": "Présidentielle 2027 : le ralliement de Bouamrane à Glucksmann, une portée plus symbolique qu’électorale",
+        "publisher": "Le Monde",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html"
+      },
+      "retiredReason": "Retire sa candidature pour soutenir Raphaël Glucksmann, candidat social-démocrate"
     },
     {
       "slug": "nathalie-arthaud",

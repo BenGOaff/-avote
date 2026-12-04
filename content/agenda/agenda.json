@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -328,6 +328,24 @@
         "url": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
       },
       "quote": "va se rendre dans la capitale italienne ce dimanche 6 décembre",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2026-12-06-premier-grand-meeting-de-fabien-roussel",
+      "kind": "meeting",
+      "title": "Premier grand meeting de Fabien Roussel",
+      "date": "2026-12-06",
+      "summary": "Premier grand meeting de campagne du candidat communiste, à Avion (Pas-de-Calais), présenté comme le début de sa campagne de terrain.",
+      "who": [
+        "fabien-roussel"
+      ],
+      "place": "Avion",
+      "source": {
+        "title": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+        "publisher": "franceinfo",
+        "url": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html"
+      },
+      "quote": "son premier meeting le 6 décembre à Avion (Pas-de-Calais)",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
