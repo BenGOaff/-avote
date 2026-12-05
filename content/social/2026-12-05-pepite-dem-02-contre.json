@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-05-pepite-dem-02-contre",
+  "at": "2026-12-05T15:55:40.090Z",
+  "kind": "pepite",
+  "card": {
+    "kicker": "SEUL CONTRE TOUS",
+    "title": "Référendum par pétition : Édouard Philippe seul contre 15 candidats",
+    "line": "19 candidats se sont prononcés. Un seul est nettement contre : Édouard Philippe.",
+    "actor": "edouard-philippe",
+    "quote": "Si je devais le dire en une formule, je dirais que le RIC, ça me hérisse",
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Un référendum lancé par pétition citoyenne ? Édouard Philippe est le seul candidat à la présidentielle nettement contre, face à 15 pour. Son mot : « le RIC, ça me hérisse ».",
+    "linkedin": "Un référendum déclenché par pétition citoyenne : sur 19 candidats à la présidentielle qui se sont prononcés, Édouard Philippe est le seul nettement contre.\n\nFace à lui, 15 candidats sont nettement pour. L'affirmation soumise : « Les citoyens devraient pouvoir déclencher un référendum par pétition. »\n\nSur Europe 1 (avec AFP), Édouard Philippe a déclaré : « Si je devais le dire en une formule, je dirais que le RIC, ça me hérisse ». Le RIC désigne le référendum d'initiative citoyenne.\n\nFaut-il donner aux citoyens la possibilité de déclencher un référendum par pétition ?\n\n#presidentielle2027",
+    "facebook": "Un référendum déclenché par une pétition des citoyens, tu en penses quoi ? Sur 19 candidats à la présidentielle, 15 sont nettement pour. Édouard Philippe est le seul nettement contre. Sur Europe 1, il a dit : « Si je devais le dire en une formule, je dirais que le RIC, ça me hérisse ». Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Référendum par pétition : Édouard Philippe seul contre 15 candidats\nLe RIC, c'est la possibilité pour les citoyens de déclencher un référendum par pétition.\n19 candidats à la présidentielle se sont prononcés.\n15 sont nettement pour. Un seul est nettement contre : Édouard Philippe.\nSur Europe 1, il a déclaré : « Si je devais le dire en une formule, je dirais que le RIC, ça me hérisse »\nTu te ranges avec qui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #RIC #referendum"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test",
+  "source": {
+    "publisher": "Europe 1 (avec AFP)",
+    "url": "https://www.europe1.fr/politique/le-referendum-dinitiative-citoyenne-ca-me-herisse-declare-edouard-philippe-3845711",
+    "title": "\"Le référendum d'initiative citoyenne, ça me hérisse\" : Édouard Philippe s'est lui aussi plié au \"grand débat\" dans les Yvelines",
+    "quote": "Si je devais le dire en une formule, je dirais que le RIC, ça me hérisse",
+    "who": "Édouard Philippe"
+  }
+}
