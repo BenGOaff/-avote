@@ -1,7 +1,88 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-04T09:44:05.924Z",
+  "updatedAt": "2026-12-05T01:03:20.095Z",
   "items": [
+    {
+      "id": "l-age-de-la-majorite-civique-serait-indissociable-de-l-age-d-ae6a62",
+      "claim": "L'âge de la majorité civique serait indissociable de l'âge de la majorité pénale, car l'article 3 de la Constitution lierait les trois.",
+      "verdict": "faux",
+      "truth": "Le texte de l'article 3 de la Constitution ne lie pas les majorités civique, civile et pénale : il ne dit rien de tel.",
+      "spreaders": [
+        "Sébastien Lecornu"
+      ],
+      "topic": "democratie",
+      "firstSeen": "2026-12-04",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/lage-de-la-majorite-civique-est-il-indissociable-de-lage-de-la-majorite-penale-comme-le-dit-sebastien-lecornu/",
+          "title": "Vote à seize ans : l’âge de la majorité civique est-il indissociable de l’âge de la majorité pénale, comme le dit Sébastien Lecornu ?",
+          "date": "2026-12-04",
+          "quote": "Le texte ne dit rien de tel."
+        }
+      ]
+    },
+    {
+      "id": "la-qualite-d-officier-de-police-judiciaire-permettrait-a-un-2c209e",
+      "claim": "La qualité d'officier de police judiciaire permettrait à un maire de refuser de marier une personne sous OQTF.",
+      "verdict": "faux",
+      "truth": "Lorsqu'il célèbre un mariage, un maire agit en officier de l'état civil, pas en tant qu'autorité de police.",
+      "spreaders": [
+        "Robert Ménard"
+      ],
+      "topic": "immigration",
+      "firstSeen": "2026-12-04",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/la-fonction-dofficier-de-police-judiciaire-de-robert-menard-lui-permet-elle-de-refuser-de-marier-une-personne-sous-oqtf/",
+          "title": "La fonction d’officier de police judiciaire de Robert Ménard lui permet-elle de refuser de marier une personne sous OQTF ?",
+          "date": "2026-12-04",
+          "quote": "lorsqu’il célèbre un mariage, un maire agit en officier de l’état civil, pas en tant qu’autorité de police."
+        }
+      ]
+    },
+    {
+      "id": "les-maires-s-exposeraient-a-des-mises-en-cause-personnelles-2c460c",
+      "claim": "Les maires s'exposeraient à des mises en cause personnelles s'ils acceptaient de marier des personnes sous OQTF.",
+      "verdict": "faux",
+      "truth": "La loi ne punit que le refus de célébrer le mariage.",
+      "spreaders": [
+        "AMF"
+      ],
+      "topic": "immigration",
+      "firstSeen": "2026-12-04",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/lobligation-pour-les-maires-de-marier-des-personnes-sous-oqtf-peut-elle-les-mettre-en-cause-personnellement-comme-le-dit-lamf/",
+          "title": "L’obligation pour les maires de marier des personnes sous OQTF peut-elle les mettre « en cause personnellement », comme le dit l’AMF ?",
+          "date": "2026-12-04",
+          "quote": "C'est faux : la loi ne punit que le refus de célébrer le mariage."
+        }
+      ]
+    },
+    {
+      "id": "une-infiltration-islamiste-du-mouvement-lyceen-en-france-aur-cca0cd",
+      "claim": "Une infiltration islamiste du mouvement lycéen en France aurait été démontrée par un reportage d'i24News.",
+      "verdict": "faux",
+      "truth": "CheckNews juge que le reportage ne démontre pas cette infiltration, affirmée contre toute évidence par son journaliste qui s'est fait passer pour d'autres personnes.",
+      "spreaders": [
+        "Zvi Yehezkeli",
+        "i24News"
+      ],
+      "topic": "securite",
+      "firstSeen": "2026-12-04",
+      "debunks": [
+        {
+          "publisher": "CheckNews (Libération)",
+          "url": "https://www.liberation.fr/checknews/une-intifada-francaise-comment-un-docu-di24news-pretend-demontrer-une-infiltration-islamiste-dans-le-mouvement-lyceen-20261204_LC3T2IGZSRG2DFPI2RMDKXZ2GQ/",
+          "title": "«Une intifada française», ou comment un docu d’i24News prétend démontrer une infiltration islamiste du mouvement lycéen",
+          "date": "2026-12-04",
+          "quote": "assure, contre toute évidence, avoir infiltré des réseaux islamistes en France"
+        }
+      ]
+    },
     {
       "id": "david-lisnard-aurait-recours-a-des-bots-sur-les-reseaux-soci-bd4375",
       "claim": "David Lisnard aurait recours à des bots sur les réseaux sociaux pour noyer les publications qui le citent aux côtés de Marine Le Pen",
