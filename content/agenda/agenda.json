@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -381,6 +381,42 @@
         "url": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html"
       },
       "quote": "Le 6 décembre 2026, il reçoit Édouard Philippe, candidat Horizons",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2026-12-06-fete-atreju-de-fratelli-d-italia",
+      "kind": "meeting",
+      "title": "Fête Atreju de Fratelli d'Italia",
+      "date": "2026-12-06",
+      "summary": "Marine Le Pen doit participer à ce rassemblement du parti de Giorgia Meloni. Libération le présente comme un rapprochement entre les deux responsables d'extrême droite.",
+      "who": [
+        "marine-le-pen"
+      ],
+      "place": "Rome",
+      "source": {
+        "title": "Marine Le Pen, un week-end à Rome et un rapprochement de raison avec Giorgia Meloni",
+        "publisher": "Libération",
+        "url": "https://www.liberation.fr/politique/elections/marine-le-pen-un-week-end-a-rome-et-un-rapprochement-de-raison-avec-giorgia-meloni-20261205_AS5EWV2UZVE5VGHQNXKEURNJYQ/"
+      },
+      "quote": "va participer dimanche 6 décembre à un rassemblement du parti d'extrême droite Fratelli d'Italia",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2026-12-06-premier-meeting-de-raphael-glucksmann-pour-la-pr",
+      "kind": "meeting",
+      "title": "Premier meeting de Raphaël Glucksmann pour la présidentielle",
+      "date": "2026-12-06",
+      "summary": "Le candidat PS-Place publique tient son premier grand meeting de campagne. Franceinfo note que François Hollande observera cette prestation de près.",
+      "who": [
+        "raphael-glucksmann"
+      ],
+      "place": "Paris",
+      "source": {
+        "title": "Glucksmann en meeting, Hollande en embuscade",
+        "publisher": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/glucksmann-en-meeting-hollande-en-embuscade_8315301.html"
+      },
+      "quote": "Le candidat du Parti socialiste à la présidentielle tiendra son premier meeting dimanche 6 décembre, à Paris.",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
