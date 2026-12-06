@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-05T16:26:24.424Z",
+  "updatedAt": "2026-12-06T16:26:52.748Z",
   "items": [
+    {
+      "id": "la-vente-de-glyphosate-en-france-aurait-augmente-de-41-depui-e78fd6",
+      "claim": "La vente de glyphosate en France aurait augmenté de 41 % depuis 2013.",
+      "verdict": "faux",
+      "truth": "La vente de glyphosate en France a connu une légère baisse au cours des dix dernières années.",
+      "spreaders": [],
+      "topic": "autre",
+      "firstSeen": "2026-12-06",
+      "debunks": [
+        {
+          "publisher": "Fake Off (20 Minutes)",
+          "url": "https://www.20minutes.fr/planete/environnement/4267403-20261206-vente-glyphosate-france-largement-augmente-dix-ans?amp%3Bat_campaign=149",
+          "title": "La vente de glyphosate en France a-t-elle largement augmenté en dix ans ?",
+          "date": "2026-12-06",
+          "quote": "En réalité celle-ci a connu une légère baisse"
+        }
+      ]
+    },
     {
       "id": "l-age-de-la-majorite-civique-serait-indissociable-de-l-age-d-ae6a62",
       "claim": "L'âge de la majorité civique serait indissociable de l'âge de la majorité pénale, car l'article 3 de la Constitution lierait les trois.",
