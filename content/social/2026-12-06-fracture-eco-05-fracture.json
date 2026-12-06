@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-06-fracture-eco-05-fracture",
+  "at": "2026-12-06T15:57:09.152Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "CHARGES SUR LES SALAIRES",
+    "title": "Baisser les charges des patrons : Zemmour et Retailleau pour, Mélenchon et Roussel contre",
+    "line": "18 candidats à la présidentielle 2027 se sont prononcés sur les cotisations payées par les employeurs.",
+    "yes": [
+      "bruno-retailleau",
+      "david-lisnard",
+      "eric-zemmour",
+      "nicolas-dupont-aignan"
+    ],
+    "no": [
+      "jean-luc-melenchon",
+      "fabien-roussel",
+      "delphine-batho",
+      "nathalie-arthaud",
+      "anasse-kazib",
+      "selma-labib"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Baisser les cotisations que les patrons paient sur les salaires : Zemmour, Retailleau et Lisnard disent oui. Mélenchon, Roussel et Arthaud disent non. Présidentielle 2027 : tu te ranges avec qui ?",
+    "linkedin": "Baisser les cotisations payées par les employeurs sur les salaires : sur ce point, la présidentielle 2027 ne vote pas en bloc.\n\nL'affirmation soumise aux candidats : « Les cotisations payées par les employeurs sur les salaires devraient baisser. » 18 candidats se sont prononcés.\n\nQuatre sont nettement pour : Bruno Retailleau, David Lisnard, Éric Zemmour et Nicolas Dupont-Aignan.\n\nSix sont nettement contre : Jean-Luc Mélenchon, Fabien Roussel, Delphine Batho, Nathalie Arthaud, Anasse Kazib et Selma Labib.\n\nLes autres candidats qui se sont prononcés, et leurs positions exactes, figurent dans le test.\n\nSur ce sujet, de quel côté te placerais-tu ?\n\n#presidentielle2027",
+    "facebook": "Baisser les cotisations que les employeurs paient sur les salaires ? Retailleau, Lisnard, Zemmour et Dupont-Aignan sont pour. Mélenchon, Roussel, Batho, Arthaud, Kazib et Labib sont contre. 18 candidats à la présidentielle 2027 se sont prononcés. Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Zemmour et Mélenchon n'ont pas la même idée des charges sur les salaires\nL'affirmation : « Les cotisations payées par les employeurs sur les salaires devraient baisser. »\n18 candidats à la présidentielle 2027 se sont prononcés.\nPour : Retailleau, Lisnard, Zemmour, Dupont-Aignan.\nContre : Mélenchon, Roussel, Batho, Arthaud, Kazib, Labib.\nEt les autres ? Tu le verras dans le test.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #cotisationsemployeurs #salaires"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
