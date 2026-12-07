@@ -1,7 +1,27 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-06T16:26:52.748Z",
+  "updatedAt": "2026-12-07T00:21:19.022Z",
   "items": [
+    {
+      "id": "aucun-manifestant-n-aurait-ete-blesse-lors-de-la-mobilisatio-4bf86e",
+      "claim": "Aucun manifestant n'aurait été blessé lors de la mobilisation contre le Canon français à Vannes.",
+      "verdict": "faux",
+      "truth": "Au moins un manifestant a été blessé : Azize, 44 ans, a eu le nez fracturé lors d'une charge policière, selon les constatations de CheckNews.",
+      "spreaders": [
+        "Préfecture du Morbihan"
+      ],
+      "topic": "securite",
+      "firstSeen": "2026-12-06",
+      "debunks": [
+        {
+          "publisher": "CheckNews (Libération)",
+          "url": "https://www.liberation.fr/checknews/mobilisation-contre-le-canon-francais-a-vannes-au-moins-un-manifestant-a-ete-blesse-contrairement-aux-annonces-du-prefet-20261206_SLAJAVTL2RA63AX37WRKIFJXU4/",
+          "title": "Mobilisation contre le Canon français à Vannes : au moins un manifestant a été blessé, contrairement aux annonces du préfet",
+          "date": "2026-12-06",
+          "quote": "Pourtant, «CheckNews» a reconstitué les circonstances dans lesquelles Azize, 44 ans, a eu le nez fracturé lors d’une charge policière."
+        }
+      ]
+    },
     {
       "id": "la-vente-de-glyphosate-en-france-aurait-augmente-de-41-depui-e78fd6",
       "claim": "La vente de glyphosate en France aurait augmenté de 41 % depuis 2013.",
