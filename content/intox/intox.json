@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-07T00:21:19.022Z",
+  "updatedAt": "2026-12-07T20:51:18.743Z",
   "items": [
+    {
+      "id": "une-aide-de-1952-euros-serait-versee-par-la-caf-en-decembre-0a3f20",
+      "claim": "Une aide de 1952 euros serait versée par la Caf en décembre aux allocataires de prestations sociales.",
+      "verdict": "trompeur",
+      "truth": "Le montant annoncé de 1952 euros correspond à une situation très particulière qui concerne peu de Français.",
+      "spreaders": [],
+      "topic": "autre",
+      "firstSeen": "2026-12-07",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/caf-une-aide-de-1952-euros-en-decembre-attention-a-ces-publications-qui-induisent-en-erreur/",
+          "title": "CAF : une aide de 1952 euros en décembre ? Attention à ces publications qui induisent en erreur",
+          "date": "2026-12-07",
+          "quote": "En réalité, le montant annoncé correspond à une situation très particulière qui concerne peu de Français."
+        }
+      ]
+    },
     {
       "id": "aucun-manifestant-n-aurait-ete-blesse-lors-de-la-mobilisatio-4bf86e",
       "claim": "Aucun manifestant n'aurait été blessé lors de la mobilisation contre le Canon français à Vannes.",
