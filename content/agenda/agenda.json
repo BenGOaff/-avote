@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -534,6 +534,26 @@
         "url": "https://www.lemonde.fr/politique/article/2026/11/24/jean-luc-melenchon-tiendra-un-meeting-le-samedi-9-janvier-a-montpellier_6814763_823448.html"
       },
       "quote": "tiendra un meeting le samedi 9 janvier à Montpellier",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2027-01-12-debat-entre-les-candidats-de-la-droite-et-du-cen",
+      "kind": "debat",
+      "title": "Débat entre les candidats de la droite et du centre",
+      "date": "2027-01-12",
+      "summary": "187 parlementaires de la droite et du centre demandent aux quatre candidats de débattre de leurs projets devant eux. Bruno Retailleau, Édouard Philippe et Gabriel Attal ont répondu favorablement, David Lisnard réserve sa réponse.",
+      "who": [
+        "bruno-retailleau",
+        "edouard-philippe",
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "source": {
+        "title": "Débat entre les candidats de la droite et du centre : vers un ticket Lisnard/ Retailleau ?",
+        "publisher": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau"
+      },
+      "quote": "débattre de leurs projets devant eux le 12 janvier",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
