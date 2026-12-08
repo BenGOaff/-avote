@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -502,6 +502,25 @@
         "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
       },
       "quote": "L'accord doit encore être validé par les adhérents du parti, du 10 au 13 décembre.",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2026-12-10-l-heure-de-verite-avec-david-lisnard",
+      "kind": "debat",
+      "title": "L'Heure de vérité avec David Lisnard",
+      "date": "2026-12-10",
+      "time": "20:40",
+      "summary": "Caroline Roux reçoit David Lisnard, candidat à l'élection présidentielle, dans l'émission politique de France 2.",
+      "who": [
+        "david-lisnard"
+      ],
+      "place": "France 2",
+      "source": {
+        "title": "\"L'heure de vérité\". Avec David Lisnard",
+        "publisher": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/l-heure-de-verite-avec-david-lisnard_8315673.html"
+      },
+      "quote": "Jeudi 10 décembre à 20h40 sur France 2, dans \"L'Heure de vérité\", Caroline Roux reçoit David Lisnard, candidat à l’élection présidentielle.",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
