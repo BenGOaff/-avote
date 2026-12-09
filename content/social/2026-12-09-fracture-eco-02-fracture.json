@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-09-fracture-eco-02-fracture",
+  "at": "2026-12-09T21:42:03.043Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "IMPÔT SUR LES RICHES",
+    "title": "Taxer les gros patrimoines : Philippot et Mélenchon d'un côté, Philippe et Zemmour de l'autre",
+    "line": "11 candidats pour, 6 contre. Glucksmann, Roussel, Attal, Lisnard : chacun a choisi son camp.",
+    "yes": [
+      "florian-philippot",
+      "jean-luc-melenchon",
+      "fabien-roussel",
+      "delphine-batho",
+      "nathalie-arthaud",
+      "anasse-kazib",
+      "selma-labib",
+      "raphael-glucksmann",
+      "bernard-cazeneuve",
+      "dominique-de-villepin",
+      "juan-branco"
+    ],
+    "no": [
+      "edouard-philippe",
+      "gabriel-attal",
+      "david-lisnard",
+      "eric-zemmour",
+      "olivier-becht",
+      "xavier-bertrand"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Taxer davantage les plus grands patrimoines : Philippot, Mélenchon et Villepin disent oui. Philippe, Attal et Zemmour disent non. Toi, tu te ranges avec qui ?",
+    "linkedin": "Faut-il taxer davantage les plus grands patrimoines ? Sur 21 candidats à la présidentielle qui se sont prononcés, 11 disent oui et 6 disent non.\n\nCôté oui, on trouve des noms qu'on n'attend pas toujours ensemble : Florian Philippot, Jean-Luc Mélenchon, Fabien Roussel, Raphaël Glucksmann, Bernard Cazeneuve et Dominique de Villepin.\n\nCôté non : Édouard Philippe, Gabriel Attal, David Lisnard, Éric Zemmour, Olivier Becht et Xavier Bertrand.\n\nLa ligne de partage ne suit pas toujours les familles politiques habituelles. Selon toi, qu'est-ce qui explique cette fracture sur la taxation des patrimoines ?\n\n#presidentielle2027",
+    "facebook": "Taxer davantage les plus grands patrimoines ? Philippot, Mélenchon, Roussel et Villepin disent oui. Philippe, Attal, Lisnard et Zemmour disent non. Au total, 11 candidats pour et 6 contre. Et toi, tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Philippot avec Mélenchon, Zemmour avec Philippe : les gros patrimoines les divisent\nLes plus grands patrimoines devraient-ils être davantage taxés ?\n11 candidats répondent oui, dont Roussel, Glucksmann et Villepin.\n6 répondent non, dont Attal, Lisnard et Bertrand.\nLes autres ? Tu les trouveras en faisant le test.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #impotsurlafortune #fiscalite"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
