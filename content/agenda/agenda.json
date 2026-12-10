@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -524,6 +524,25 @@
       "addedBy": "veille claude-haiku-5-5"
     },
     {
+      "id": "2026-12-12-deplacement-de-marine-le-pen-a-mayotte",
+      "kind": "meeting",
+      "title": "Déplacement de Marine Le Pen à Mayotte",
+      "date": "2026-12-12",
+      "end": "2026-12-14",
+      "summary": "Déplacement annoncé, alors que des élus, parents et enseignants alertent sur l'éducation, l'insertion et l'aide à la parentalité après des violences à Mayotte.",
+      "who": [
+        "marine-le-pen"
+      ],
+      "place": "Mayotte",
+      "source": {
+        "title": "A Mayotte, en proie à une flambée de violences, les limites d’une politique tout-sécuritaire",
+        "publisher": "Le Monde",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/10/a-mayotte-en-proie-a-une-flambee-de-violences-les-limites-d-une-politique-tout-securitaire_6820379_823448.html"
+      },
+      "quote": "Marine Le Pen va effectuer un déplacement du 12 au 14 décembre",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
       "id": "2026-12-17-echeance-constitutionnelle-pour-le-budget-2027",
       "kind": "institution",
       "title": "Échéance constitutionnelle pour le budget 2027",
@@ -573,6 +592,23 @@
         "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau"
       },
       "quote": "débattre de leurs projets devant eux le 12 janvier",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2027-03-04-examen-du-pourvoi-en-cassation-de-marine-le-pen",
+      "kind": "institution",
+      "title": "Examen du pourvoi en cassation de Marine Le Pen",
+      "date": "2027-03-04",
+      "summary": "La Cour de cassation indique que l'examen devrait se tenir ce jour-là, avec une décision avant la présidentielle, si aucune question prioritaire de constitutionnalité n'est transmise la semaine prochaine.",
+      "who": [
+        "marine-le-pen"
+      ],
+      "source": {
+        "title": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+        "publisher": "Le Monde",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html"
+      },
+      "quote": "l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
