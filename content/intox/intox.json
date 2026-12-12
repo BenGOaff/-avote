@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-11T00:18:30.184Z",
+  "updatedAt": "2026-12-12T00:36:21.015Z",
   "items": [
+    {
+      "id": "une-interview-de-migrants-affirmerait-avoir-ete-payes-par-l-db313b",
+      "claim": "Une interview de migrants affirmerait avoir été payés par l'équipe de Raphaël Glucksmann pour participer à des violences urbaines.",
+      "verdict": "faux",
+      "truth": "Cette interview est publiée sur un faux site et présentée à tort comme réalisée par le média Frontières.",
+      "spreaders": [],
+      "topic": "securite",
+      "firstSeen": "2026-12-11",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/attention-a-cette-pretendue-interview-de-migrants-qui-auraient-ete-payes-par-lequipe-de-raphael-glucksmann-pour-participer-a-des-violences-urbaines/",
+          "title": "Attention à cette prétendue interview de migrants qui auraient été payés par l’équipe de Raphaël Glucksmann pour participer à des violences urbaines",
+          "date": "2026-12-11",
+          "quote": "Cependant, cette interview présentée comme étant réalisée par le média d'extrême droite Frontières a été publiée sur un faux site."
+        }
+      ]
+    },
     {
       "id": "l-etat-prendrait-la-moitie-de-ce-que-vous-avez-construit-le-082048",
       "claim": "L'État prendrait la moitié de ce que vous avez construit le jour de votre mort, via les droits de succession.",
