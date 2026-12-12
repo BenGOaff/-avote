@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-12-fracture-eco-01-fracture",
+  "at": "2026-12-12T22:43:00.519Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "IMPÔTS : LA FRACTURE",
+    "title": "Plus d'impôt pour les hauts revenus : Mélenchon et Philippot oui, Attal et Retailleau non",
+    "line": "14 candidats à la présidentielle se sont prononcés. Cinq sont nettement pour, cinq nettement contre.",
+    "yes": [
+      "florian-philippot",
+      "jean-luc-melenchon",
+      "fabien-roussel",
+      "anasse-kazib",
+      "francois-asselineau"
+    ],
+    "no": [
+      "gabriel-attal",
+      "bruno-retailleau",
+      "david-lisnard",
+      "olivier-becht",
+      "emmanuel-dubuisson"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Présidentielle 2027 : faire payer plus d'impôt sur le revenu aux plus hauts revenus ? Mélenchon, Philippot et Roussel disent oui. Attal, Retailleau et Lisnard disent non. Toi, tu te ranges avec qui ?",
+    "linkedin": "Faire payer davantage d'impôt sur le revenu aux plus hauts revenus : Jean-Luc Mélenchon et Florian Philippot sont pour, Gabriel Attal et Bruno Retailleau sont contre.\n\nSur cette question posée dans le test de Ça vote ?, 14 candidats à la présidentielle de 2027 se sont prononcés.\n\nCinq sont nettement pour : Florian Philippot, Jean-Luc Mélenchon, Fabien Roussel, Anasse Kazib et François Asselineau.\n\nCinq sont nettement contre : Gabriel Attal, Bruno Retailleau, David Lisnard, Olivier Becht et Emmanuel Dubuisson.\n\nLes quatre autres candidats ne sont ni nettement pour ni nettement contre.\n\nSelon vous, la question de l'impôt sur le revenu des plus hauts revenus fera-t-elle partie des sujets qui comptent dans la campagne ?\n\n#presidentielle2027",
+    "facebook": "Faut-il que les plus hauts revenus paient davantage d'impôt sur le revenu ? Pour : Mélenchon, Philippot, Roussel, Kazib, Asselineau. Contre : Attal, Retailleau, Lisnard, Becht, Dubuisson. Quatre autres candidats sur 14 ne tranchent pas nettement. Toi, tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Plus d'impôt pour les hauts revenus : Philippot et Mélenchon oui, Attal et Retailleau non\n14 candidats à la présidentielle se sont prononcés sur la question.\nCinq sont nettement pour : Florian Philippot, Jean-Luc Mélenchon, Fabien Roussel, Anasse Kazib, François Asselineau.\nCinq sont nettement contre : Gabriel Attal, Bruno Retailleau, David Lisnard, Olivier Becht, Emmanuel Dubuisson.\nLes quatre autres ne tranchent pas nettement.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #impotsurlerevenu"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
