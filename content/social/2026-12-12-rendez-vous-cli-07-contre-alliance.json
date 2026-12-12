@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-12-rendez-vous-cli-07-contre-alliance",
+  "at": "2026-12-12T08:26:10.855Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Éoliennes : Mélenchon et Villepin refusent d'arrêter d'en construire",
+    "line": "Présidentielle 2027 : 5 candidats contre l'arrêt, 4 pour, sur 12 qui ont pris position.",
+    "duo": [
+      "jean-luc-melenchon",
+      "dominique-de-villepin"
+    ],
+    "cta": "Vois où se range chacun"
+  },
+  "text": {
+    "x": "Présidentielle 2027 : Mélenchon et Villepin refusent tous les deux d'arrêter de construire des éoliennes. Tu les attendais du même côté ?",
+    "linkedin": "Présidentielle 2027 : Mélenchon et Villepin sont d'accord sur les éoliennes. Tous deux sont nettement contre l'idée d'arrêter d'en construire.\n\nLa mesure soumise aux candidats : « La France devrait arrêter de construire de nouvelles éoliennes. » Sur 12 candidats qui ont pris position, 5 sont nettement contre et 4 nettement pour.\n\nDans son programme, Jean-Luc Mélenchon veut « mettre en œuvre un plan d'urgence pour l'éolien maritime ». Dominique de Villepin cite « éolien terrestre et marin, solaire, hydraulique, biomasse » pour développer le parc énergétique français.\n\nDeux familles politiques éloignées, une même réponse sur ce point précis. Selon toi, quel autre sujet de la campagne réunit des adversaires qu'on n'attend pas ensemble ?\n\n#presidentielle2027",
+    "facebook": "Mélenchon et Villepin dans le même camp ? Sur les éoliennes, oui : les deux refusent que la France arrête d'en construire. Au total, 5 candidats à la présidentielle sont contre l'arrêt, 4 pour. Toi, tu continues ou tu arrêtes ? Le test est sur çavote.fr",
+    "instagram": "Éoliennes : Mélenchon et Villepin du même côté pour 2027\nLa mesure : « La France devrait arrêter de construire de nouvelles éoliennes. »\nJean-Luc Mélenchon et Dominique de Villepin sont tous les deux nettement contre.\nOn ne les attend pas ensemble.\nSur 12 candidats qui ont pris position : 5 contre, 4 pour.\nEt les autres, ils sont où ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #eoliennes #energie"
+  },
+  "target": "/programmes/climat-et-energie/eoliennes",
+  "targetLabel": "Voir qui propose quoi"
+}
