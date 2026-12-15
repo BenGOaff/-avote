@@ -1,7 +1,43 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-13T22:55:37.898Z",
+  "updatedAt": "2026-12-15T03:46:31.367Z",
   "items": [
+    {
+      "id": "l-etat-francais-prendrait-la-moitie-de-ce-qu-un-salarie-gagn-a4d12f",
+      "claim": "L'État français prendrait la moitié de ce qu'un salarié gagne pendant toute sa vie.",
+      "verdict": "trompeur",
+      "truth": "Près de la moitié des revenus est bien mise en commun, mais elle revient aux Français sous forme de protection sociale et de services publics. L'allégation est réductrice.",
+      "spreaders": [],
+      "topic": "eco",
+      "firstSeen": "2026-12-14",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/letat-francais-prend-il-la-moitie-de-ce-quun-salarie-gagne-pendant-toute-sa-vie/",
+          "title": "L’État français prend-il la moitié de ce qu’un salarié gagne pendant toute sa vie ?",
+          "date": "2026-12-14",
+          "quote": "Près de la moitié des revenus est bel et bien mis en commun, mais celle-ci revient aux Français sous forme de protection sociale et de services publics."
+        }
+      ]
+    },
+    {
+      "id": "le-canon-francais-serait-finance-par-ses-banquets-et-non-par-460547",
+      "claim": "Le Canon français serait financé par ses banquets et non par le milliardaire Pierre-Edouard Stérin.",
+      "verdict": "trompeur",
+      "truth": "Les banquets permettent effectivement au Canon français de générer des bénéfices, mais Pierre-Edouard Stérin détient 30% des parts via son fonds Odyssée Impact. Les fondateurs le décrivent comme un actionnaire passif.",
+      "spreaders": [],
+      "topic": "autre",
+      "firstSeen": "2026-12-14",
+      "debunks": [
+        {
+          "publisher": "Vrai ou fake (franceinfo)",
+          "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-canon-francais-est-il-finance-par-ses-banquets-et-non-par-le-milliardaire-pierre-edouard-sterin_8313903.html",
+          "title": "VRAI OU FAUX. Le Canon français est-il financé par ses banquets et non par le milliardaire Pierre-Edouard Stérin ?",
+          "date": "2026-12-14",
+          "quote": "Pierre-Edouard Stérin en détient 30% des parts via son fonds Odyssée Impact."
+        }
+      ]
+    },
     {
       "id": "une-interview-de-migrants-affirmerait-avoir-ete-payes-par-l-db313b",
       "claim": "Une interview de migrants affirmerait avoir été payés par l'équipe de Raphaël Glucksmann pour participer à des violences urbaines.",
