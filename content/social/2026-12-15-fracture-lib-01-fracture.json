@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-15-fracture-lib-01-fracture",
+  "at": "2026-12-15T02:40:26.375Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "AIDE À MOURIR",
+    "title": "Attal et Mélenchon pour l'aide à mourir, Le Pen et Retailleau contre",
+    "line": "14 candidats se sont prononcés : 6 pour, 7 contre. Une seule question, sous conditions strictes.",
+    "yes": [
+      "gabriel-attal",
+      "jean-luc-melenchon",
+      "delphine-batho",
+      "nathalie-arthaud",
+      "selma-labib",
+      "olivier-becht"
+    ],
+    "no": [
+      "bruno-retailleau",
+      "david-lisnard",
+      "marine-le-pen",
+      "eric-zemmour",
+      "nicolas-dupont-aignan",
+      "florian-philippot",
+      "francois-asselineau"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Aide à mourir : Gabriel Attal et Jean-Luc Mélenchon sont pour. Marine Le Pen et Bruno Retailleau sont contre. Tu te ranges avec qui ?",
+    "linkedin": "Aide à mourir : Gabriel Attal et Jean-Luc Mélenchon sont pour, Marine Le Pen et Bruno Retailleau sont contre.\n\nL'affirmation soumise aux candidats : « Une personne atteinte d'une maladie grave et incurable devrait pouvoir obtenir une aide à mourir, sous conditions strictes. »\n\nSur 14 candidats qui se sont prononcés, 6 sont nettement pour : Gabriel Attal, Jean-Luc Mélenchon, Delphine Batho, Nathalie Arthaud, Selma Labib et Olivier Becht.\n\n7 sont nettement contre : Bruno Retailleau, David Lisnard, Marine Le Pen, Éric Zemmour, Nicolas Dupont-Aignan, Florian Philippot et François Asselineau.\n\nEt toi, tu te ranges de quel côté, et pourquoi ?\n\n#presidentielle2027",
+    "facebook": "Aide à mourir, sous conditions strictes, pour une personne atteinte d'une maladie grave et incurable : Gabriel Attal et Jean-Luc Mélenchon sont pour, Marine Le Pen et Bruno Retailleau sont contre. Sur 14 candidats, 6 sont pour et 7 contre. Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Attal et Mélenchon d'un côté, Le Pen et Retailleau de l'autre\nAide à mourir pour une personne atteinte d'une maladie grave et incurable, sous conditions strictes.\nSur 14 candidats qui se sont prononcés : 6 sont pour, 7 sont contre.\nPour : Gabriel Attal, Jean-Luc Mélenchon, Nathalie Arthaud.\nContre : Bruno Retailleau, Marine Le Pen, Éric Zemmour.\nTu es de quel côté ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #aidealamourir #findevie"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
