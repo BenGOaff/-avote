@@ -182,10 +182,10 @@
     "model": "claude-sonnet-5-5"
   },
   "juan-branco": {
-    "analysis": "Les positions documentées portent surtout sur les institutions et l'économie. Côté démocratie : référendum d'initiative citoyenne, mandats révocables, abrogation du 49.3, constituante, suppression des régions. Côté économie et santé : nationalisations, rétablissement de l'ISF, baisse des droits de succession pour la plupart des foyers, abolition des mutuelles au profit d'une Sécurité sociale unique. Sur l'Europe, une citation évoque la préparation d'une sortie de l'Union, et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur l'immigration, la justice, l'école, le logement, les transports et les libertés, peu de positions sont documentées dans cette base, et plusieurs thèmes restent donc largement vides.",
-    "remark": "Le programme veut à la fois baisser les prélèvements et nationaliser l'électricité, l'eau, la santé et les autoroutes : le financement global reste à lire de près.",
-    "basedOn": "live-202611020943",
-    "generatedAt": "2026-11-02T09:43:56.949Z",
+    "analysis": "Sur les institutions, les positions documentées vont vers plus de contrôle direct : RIC, mandats révocables, abrogation du 49.3, constituante, prise en compte du vote blanc. Côté économie et santé, on trouve des nationalisations, le rétablissement de l'ISF, la fin des droits de succession pour 90 % des foyers, l'absorption des mutuelles dans la Sécurité sociale. Sur l'Europe, une déclaration parle de « se préparer à la sortie de l'Union européenne » ; le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur la justice et l'immigration, les positions vont vers l'exécution des peines courtes et des régularisations conditionnées. Plusieurs thèmes restent très partiellement couverts.",
+    "remark": "La baisse des prélèvements et la hausse des dépenses sont toutes deux annoncées ; on n'a pas trouvé de chiffrage d'ensemble.",
+    "basedOn": "live-202612161715",
+    "generatedAt": "2026-12-16T17:15:15.810Z",
     "model": "claude-sonnet-5-5"
   },
   "emmanuel-dubuisson": {
@@ -200,6 +200,13 @@
     "remark": "Les pièces sont détaillées sur l'abattage et la chasse. Sur les loyers, les retraites et les impôts, on n'a rien trouvé.",
     "basedOn": "live-202611020943",
     "generatedAt": "2026-11-02T09:44:06.048Z",
+    "model": "claude-sonnet-5-5"
+  },
+  "clementine-autain": {
+    "analysis": "Sur les retraites, les positions documentées vont vers un départ à 60 ans avec 40 annuités et rejettent tout recul au-delà de 64 ans. Pour le logement, l'encadrement des loyers est présenté comme à généraliser, avec des mesures sur le foncier. Sur l'immigration, les citations s'opposent à une priorité nationale pour le logement social, à une restriction du regroupement familial et à une baisse des entrées, et réclament la régularisation des travailleurs sans-papiers. Côté institutions, le RIC est défendu et la privatisation de l'audiovisuel public rejetée. Pour la plupart des autres thèmes, aucune position explicite n'a été trouvée.",
+    "remark": "Neuf positions codées, beaucoup de thèmes vides : la fiche reste à compléter.",
+    "basedOn": "live-202612161715",
+    "generatedAt": "2026-12-16T17:15:19.200Z",
     "model": "claude-sonnet-5-5"
   }
 }
