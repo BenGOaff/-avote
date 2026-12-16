@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-16-rendez-vous-rdv-medias",
+  "at": "2026-12-16T07:47:18.143Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "QUI POSSÈDE QUOI ?",
+    "title": "Bolloré, Arnault, Saadé, Niel : qui possède le média qui te parle de la présidentielle ?",
+    "line": "Chaînes, radios, journaux : le propriétaire final de chaque média, et les rappels à l'ordre de l'Arcom.",
+    "cta": "Voir qui possède quoi"
+  },
+  "text": {
+    "x": "Bolloré, Arnault, Saadé, Niel, Drahi, Kretinsky ou l'État : à qui appartient le média qui te parle de la campagne ? La liste, chaîne par chaîne.",
+    "linkedin": "Bolloré, Arnault, Saadé, Niel, Drahi, Kretinsky, l'État : derrière les grands médias qui couvrent la présidentielle, on retrouve ces noms.\n\nNous avons rassemblé, pour chaque chaîne, radio et journal, le propriétaire final.\n\nLe tableau indique aussi les rappels à l'ordre adressés par l'Arcom, le régulateur de l'audiovisuel.\n\nL'idée est simple : savoir qui détient le titre ou l'antenne avant de lire ou d'écouter ce qu'il dit des candidats.\n\nQuand tu t'informes sur la campagne, regardes-tu à qui appartient le média ?\n\n#presidentielle2027",
+    "facebook": "Tu écoutes une radio ou une chaîne pendant la campagne : sais-tu à qui elle appartient ? Bolloré, Arnault, Saadé, Niel, Drahi, Kretinsky ou l'État, on a listé le propriétaire final de chaque média, avec les rappels à l'ordre de l'Arcom. Y a-t-il un nom qui te surprend ? Le test est sur çavote.fr",
+    "instagram": "Le journal que tu lis appartient à qui ?\nChaînes, radios, journaux : on a mis le propriétaire final en face de chaque média.\nBolloré, Arnault, Saadé, Niel, Drahi, Kretinsky, ou l'État.\nAvec, quand il y en a, les rappels à l'ordre de l'Arcom.\nTu connais le nom derrière ta radio du matin ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #proprietairesdesmedias #concentrationdesmedias"
+  },
+  "target": "/medias",
+  "targetLabel": "Voir qui possède quoi"
+}
