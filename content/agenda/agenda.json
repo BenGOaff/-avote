@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-16",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -557,6 +557,23 @@
         "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html"
       },
       "quote": "l'audience dédiée mercredi 16 décembre",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2026-12-16-decision-de-la-cour-de-cassation-sur-le-recours",
+      "kind": "institution",
+      "title": "Décision de la Cour de cassation sur le recours de Marine Le Pen",
+      "date": "2026-12-16",
+      "summary": "Selon Libération, cette décision doit éclaircir le destin présidentiel de Marine Le Pen en 2027, alors qu'elle est menacée par l'inéligibilité.",
+      "who": [
+        "marine-le-pen"
+      ],
+      "source": {
+        "title": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+        "publisher": "Libération",
+        "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
+      },
+      "quote": "Selon la décision qui sera rendue ce mercredi 16 décembre",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
