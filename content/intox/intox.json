@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-15T03:46:31.367Z",
+  "updatedAt": "2026-12-16T02:59:17.718Z",
   "items": [
+    {
+      "id": "la-deputee-lfi-mathilde-panot-aurait-demande-la-suppression-c599cf",
+      "claim": "La députée LFI Mathilde Panot aurait demandé la suppression des chants et fêtes de Noël au nom de la laïcité.",
+      "verdict": "faux",
+      "truth": "Elle n'a jamais tenu ces propos et les a elle-même réfutés.",
+      "spreaders": [],
+      "topic": "autre",
+      "firstSeen": "2026-12-15",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/la-deputee-lfi-mathilde-panot-a-t-elle-appele-a-supprimer-les-chants-et-fetes-de-noel-au-nom-de-la-laicite/",
+          "title": "La députée LFI Mathilde Panot a-t-elle appelé à supprimer les chants et fêtes de Noël au nom de la laïcité ?",
+          "date": "2026-12-15",
+          "quote": "En réalité, elle n'a jamais tenu ces propos et les a elle-même réfutés."
+        }
+      ]
+    },
     {
       "id": "l-etat-francais-prendrait-la-moitie-de-ce-qu-un-salarie-gagn-a4d12f",
       "claim": "L'État français prendrait la moitié de ce qu'un salarié gagne pendant toute sa vie.",
