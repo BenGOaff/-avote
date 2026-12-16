@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-pepite-tra-03-contre",
+  "at": "2026-12-16T02:38:42.058Z",
+  "kind": "pepite",
+  "card": {
+    "kicker": "SEUL CONTRE 5",
+    "title": "Plus d'enseignants pour des classes moins chargées : Retailleau est le seul à dire non",
+    "line": "10 candidats à la présidentielle se sont prononcés. Cinq sont nettement pour, Bruno Retailleau est nettement contre.",
+    "actor": "bruno-retailleau",
+    "quote": "Ce budget va créer 8500 postes supplémentaires dans la fonction publique, dont 4500 à l’Éducation nationale alors qu’il y a eu 109 000 élèves en moins dans le primaire pour cette rentrée.",
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Présidentielle 2027 : plus d'enseignants pour réduire les effectifs par classe ? Cinq candidats sont pour, Bruno Retailleau est le seul nettement contre. Tu te ranges avec qui ?",
+    "linkedin": "Plus d'enseignants pour des classes moins chargées : sur 10 candidats à la présidentielle, Bruno Retailleau est le seul nettement contre.\n\nL'affirmation soumise aux candidats : « L'État devrait recruter davantage d'enseignants pour réduire le nombre d'élèves par classe. » Dix se sont prononcés. Cinq sont nettement pour, un seul est nettement contre : Bruno Retailleau, Les Républicains.\n\nSon argument porte sur le budget : « Ce budget va créer 8500 postes supplémentaires dans la fonction publique, dont 4500 à l'Éducation nationale alors qu'il y a eu 109 000 élèves en moins dans le primaire pour cette rentrée. »\n\nFaut-il adapter le nombre d'enseignants à la baisse des effectifs, ou s'en servir pour alléger les classes ? Qu'en pensez-vous ?\n\n#presidentielle2027",
+    "facebook": "Présidentielle 2027 : faut-il recruter plus d'enseignants pour réduire le nombre d'élèves par classe ? Cinq candidats répondent nettement oui. Bruno Retailleau est le seul à répondre nettement non, en citant les 109 000 élèves en moins dans le primaire. Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Moins d'élèves par classe : Retailleau seul contre 5 candidats\nSur 10 candidats à la présidentielle, cinq sont nettement pour recruter plus d'enseignants.\nBruno Retailleau est le seul nettement contre.\nSa phrase sur le budget : « Ce budget va créer 8500 postes supplémentaires dans la fonction publique, dont 4500 à l'Éducation nationale alors qu'il y a eu 109 000 élèves en moins dans le primaire pour cette rentrée. »\nEt toi, tu es d'accord avec qui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #enseignants #ecole"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test",
+  "source": {
+    "publisher": "Les Républicains",
+    "url": "https://republicains.fr/actualites/2025/10/22/bruno-retailleau-en-letat-le-projet-de-budget-est-invotable/",
+    "title": "« En l’état, le projet de budget est invotable »",
+    "quote": "Ce budget va créer 8500 postes supplémentaires dans la fonction publique, dont 4500 à l’Éducation nationale alors qu’il y a eu 109 000 élèves en moins dans le primaire pour cette rentrée.",
+    "who": "Bruno Retailleau"
+  }
+}
