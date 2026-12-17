@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-pepite-dem-09-pour",
+  "at": "2026-12-17T13:45:12.281Z",
+  "kind": "pepite",
+  "card": {
+    "kicker": "SEULE CONTRE TOUS",
+    "title": "Marine Le Pen veut privatiser France Télévisions et Radio France. 3 candidats disent non",
+    "line": "Sur la privatisation de l'audiovisuel public, elle est la seule à dire oui nettement.",
+    "actor": "marine-le-pen",
+    "quote": "privatiser l’audiovisuel public pour supprimer les 138€ de redevance",
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Marine Le Pen veut privatiser France Télévisions et Radio France pour supprimer les 138€ de redevance. Face à elle, 3 candidats disent clairement non. Tu te ranges avec qui ?",
+    "linkedin": "Marine Le Pen veut privatiser France Télévisions et Radio France. Elle est la seule à le dire nettement.\n\nDans son programme, elle écrit : « Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l’audiovisuel public pour supprimer les 138€ de redevance. »\n\nSur les six candidats qui se sont prononcés sur cette question, trois disent clairement non. Un seul dit clairement oui.\n\nLa redevance de 138€ contre l'audiovisuel public : où places-tu la limite entre service public et économie de 138€ ?\n\n#audiovisuelpublic",
+    "facebook": "Marine Le Pen propose de privatiser France Télévisions et Radio France pour supprimer les 138€ de redevance. Sur les six candidats qui se sont prononcés, elle est la seule à dire oui nettement, face à trois qui disent clairement non. Et toi, tu garderais l'audiovisuel public ou tu supprimerais la redevance ? Le test est sur çavote.fr",
+    "instagram": "Marine Le Pen veut privatiser France Télévisions et Radio France\nSa promesse : supprimer les 138€ de redevance.\nSur ce point, elle est la seule à dire oui nettement.\nFace à elle, 3 candidats disent clairement non.\nSix candidats se sont prononcés. Tu te ranges avec qui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #audiovisuelpublic #redevance"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test",
+  "source": {
+    "publisher": "Site de campagne de Marine Le Pen (mlafrance.fr)",
+    "url": "https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf",
+    "title": "22 mesures pour 2022",
+    "quote": "Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l’audiovisuel public pour supprimer les 138€ de redevance.",
+    "who": "Marine Le Pen"
+  }
+}
