@@ -1,7 +1,27 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-17T00:18:03.049Z",
+  "updatedAt": "2026-12-17T14:27:19.993Z",
   "items": [
+    {
+      "id": "le-president-de-la-republique-aurait-le-droit-de-changer-de-89c300",
+      "claim": "Le président de la République aurait le droit de changer de Premier ministre à tout moment.",
+      "verdict": "faux",
+      "truth": "Selon la Constitution, les fonctions du Premier ministre ne prennent fin que s'il remet la démission de son gouvernement.",
+      "spreaders": [
+        "Édouard Philippe"
+      ],
+      "topic": "democratie",
+      "firstSeen": "2026-12-17",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/est-ce-que-le-president-de-la-republique-a-le-droit-de-changer-de-premier-ministre-comme-le-dit-edouard-philippe/",
+          "title": "Est-ce que le Président de la République « a le droit de changer de Premier ministre », comme le dit Édouard Philippe ?",
+          "date": "2026-12-17",
+          "quote": "Faux en droit. Dans un documentaire, Édouard Philippe affirme que le Président a « le droit de changer de Premier ministre ». Mais selon la Constitution, les fonctions du Premier ministre ne prennent fin que s’il remet la démission de son gouvernement."
+        }
+      ]
+    },
     {
       "id": "la-deputee-lfi-mathilde-panot-aurait-demande-la-suppression-c599cf",
       "claim": "La députée LFI Mathilde Panot aurait demandé la suppression des chants et fêtes de Noël au nom de la laïcité.",
