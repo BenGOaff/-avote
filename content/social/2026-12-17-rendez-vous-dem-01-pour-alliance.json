@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-rendez-vous-dem-01-pour-alliance",
+  "at": "2026-12-17T20:47:06.497Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Mélenchon et Le Pen veulent des députés élus à la proportionnelle",
+    "line": "7 candidats sont pour, 3 contre, sur 13 qui ont pris position.",
+    "duo": [
+      "jean-luc-melenchon",
+      "marine-le-pen"
+    ],
+    "cta": "Vois qui propose quoi"
+  },
+  "text": {
+    "x": "Mélenchon et Le Pen veulent tous les deux des députés élus à la proportionnelle. Sur 13 candidats qui ont pris position, 7 sont pour et 3 contre. Tu les attendais du même côté ?",
+    "linkedin": "Mélenchon et Le Pen défendent la même mesure : élire les députés à la proportionnelle.\n\nJean-Luc Mélenchon (La France insoumise) écrit sur son site de campagne : « Passer à un régime parlementaire stable avec des députés élus à la proportionnelle ». Marine Le Pen (Rassemblement national) écrit sur le sien : « Instaurer le Referendum d'Initiative Citoyenne et mettre en place la proportionnelle. »\n\nSur 13 candidats qui ont pris position sur cette mesure, 7 sont nettement pour et 3 nettement contre.\n\nLa proportionnelle pour élire les députés : tu la veux, ou tu préfères garder le mode de scrutin actuel ?\n\n#presidentielle2027",
+    "facebook": "Mélenchon et Le Pen, deux candidats qu'on n'attend pas du même côté, veulent tous les deux que les députés soient élus à la proportionnelle. Sur 13 candidats qui ont pris position, 7 sont pour et 3 contre. Toi, tu changerais la façon d'élire les députés ? Le test est sur çavote.fr",
+    "instagram": "Mélenchon et Le Pen veulent la proportionnelle aux législatives\nLes deux sont pour que les députés soient élus à la proportionnelle.\nMélenchon : « Passer à un régime parlementaire stable avec des députés élus à la proportionnelle ».\nLe Pen : « Instaurer le Referendum d'Initiative Citoyenne et mettre en place la proportionnelle. »\nSur 13 candidats qui ont pris position : 7 pour, 3 contre.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #proportionnelle #legislatives"
+  },
+  "target": "/programmes/democratie-et-institutions/proportionnelle-aux-legislatives",
+  "targetLabel": "Voir qui propose quoi"
+}
