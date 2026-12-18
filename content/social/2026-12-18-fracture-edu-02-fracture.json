@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-18-fracture-edu-02-fracture",
+  "at": "2026-12-18T13:21:20.303Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "LE COLLÈGE DIVISE",
+    "title": "Groupes de niveau au collège : Attal et Zemmour pour, Philippe et Mélenchon contre",
+    "line": "Français et maths : 10 candidats se sont prononcés, 4 pour, 6 contre.",
+    "yes": [
+      "gabriel-attal",
+      "bruno-retailleau",
+      "eric-zemmour",
+      "nicolas-dupont-aignan"
+    ],
+    "no": [
+      "edouard-philippe",
+      "jean-luc-melenchon",
+      "fabien-roussel",
+      "delphine-batho",
+      "anasse-kazib",
+      "selma-labib"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Groupes de niveau en français et en maths au collège : Attal, Retailleau et Zemmour pour. Philippe, Mélenchon et Roussel contre. Tu te ranges avec qui ?",
+    "linkedin": "Groupes de niveau au collège : Gabriel Attal et Éric Zemmour d'un côté, Édouard Philippe et Jean-Luc Mélenchon de l'autre.\n\nL'affirmation soumise aux candidats : « Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques. »\n\nDix candidats se sont prononcés. Quatre sont nettement pour : Gabriel Attal, Bruno Retailleau, Éric Zemmour et Nicolas Dupont-Aignan.\n\nSix sont nettement contre : Édouard Philippe, Jean-Luc Mélenchon, Fabien Roussel, Delphine Batho, Anasse Kazib et Selma Labib.\n\nLe clivage ne sépare pas les familles politiques comme on s'y attend : Attal et Philippe, par exemple, ne sont pas du même côté.\n\nSur l'organisation des classes au collège, de quel côté te placerais-tu, et pourquoi ?\n\n#presidentielle2027 #école",
+    "facebook": "Séparer les élèves par niveau en français et en maths au collège ? Gabriel Attal, Bruno Retailleau, Éric Zemmour et Nicolas Dupont-Aignan disent oui. Édouard Philippe, Jean-Luc Mélenchon et Fabien Roussel disent non, avec trois autres candidats. Tu serais plutôt d'un côté ou de l'autre ? Le test est sur çavote.fr",
+    "instagram": "Groupes de niveau au collège : Attal et Zemmour pour, Philippe et Mélenchon contre\nEn français et en maths, faut-il répartir les élèves selon leur niveau ?\nPour : Gabriel Attal, Bruno Retailleau, Éric Zemmour, Nicolas Dupont-Aignan.\nContre : Édouard Philippe, Jean-Luc Mélenchon, Fabien Roussel et trois autres.\nÀ 10 candidats, la ligne ne suit pas les camps habituels.\nTu mettrais ton enfant dans quel groupe ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #groupesdeniveau #collège"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
