@@ -714,6 +714,23 @@
       "addedBy": "veille claude-haiku-5-5"
     },
     {
+      "id": "2027-03-04-audience-du-pourvoi-en-cassation-de-marine-le-pe",
+      "kind": "institution",
+      "title": "Audience du pourvoi en cassation de Marine Le Pen",
+      "date": "2027-03-04",
+      "summary": "Audience de la Cour de cassation sur le pourvoi de Marine Le Pen contre sa condamnation en appel dans l'affaire des assistants parlementaires du RN. L'arrêt est attendu début avril 2027, à quelques jours du premier tour.",
+      "who": [
+        "marine-le-pen"
+      ],
+      "source": {
+        "title": "Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation",
+        "publisher": "20 Minutes",
+        "url": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation?amp%3Bat_campaign=149"
+      },
+      "quote": "L’audience du pourvoi en cassation de Marine Le Pen au sujet de sa condamnation en appel dans l’affaire des assistants parlementaires du RN est prévue le 4 mars",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
       "id": "2027-03-21-conclusions-de-la-convention-citoyenne-sur-les-f",
       "kind": "institution",
       "title": "Conclusions de la convention citoyenne sur les finances publiques",
