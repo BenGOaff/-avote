@@ -1,96 +1,96 @@
 {
-  "lastRun": "2026-12-17T21:08:36.894Z",
-  "lastSuccess": "2026-12-17T21:08:36.894Z",
+  "lastRun": "2026-12-18T12:30:44.084Z",
+  "lastSuccess": "2026-12-18T12:30:44.084Z",
   "feeds": [
     {
       "id": "20minutes-politique",
       "name": "20 Minutes",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "assemblee-documents",
       "name": "Assemblée nationale",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "blast",
       "name": "Blast",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "conseil-constitutionnel",
       "name": "Conseil constitutionnel",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "elysee",
       "name": "Élysée",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "franceinfo-politique",
       "name": "franceinfo",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "franceinfo-presidentielle",
       "name": "franceinfo (présidentielle)",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "humanite-politique",
       "name": "L'Humanité",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "lcp",
       "name": "LCP",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "lefigaro-politique",
       "name": "Le Figaro",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "lemonde-politique",
       "name": "Le Monde",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "liberation-politique",
       "name": "Libération",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "mediapart",
       "name": "Mediapart",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "publicsenat",
       "name": "Public Sénat",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     },
     {
       "id": "senat-presse",
       "name": "Sénat",
       "ok": true,
-      "lastSuccess": "2026-12-17T21:08:36.894Z"
+      "lastSuccess": "2026-12-18T12:30:44.084Z"
     }
   ]
 }

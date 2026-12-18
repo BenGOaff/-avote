@@ -1,6 +1,6 @@
 {
   "_note": "Rendez-vous de campagne repérés dans la presse : chacun avec sa source et la phrase qui donne la date. Les échéances légales (tours, inscription, parrainages, campagne officielle) sont calculées dans src/lib/agenda.ts. Ajout automatique par la veille (scripts/veille.ts), jamais de date déduite.",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "events": [
     {
       "id": "2026-10-24-congres-du-rn-a-orleans",
@@ -694,6 +694,23 @@
         "url": "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html"
       },
       "quote": "L'audience dans l'affaire des assistants d'eurodéputés du Front National se tiendra donc le 4 mars prochain",
+      "addedBy": "veille claude-haiku-5-5"
+    },
+    {
+      "id": "2027-03-04-audience-de-marine-le-pen-devant-la-cour-de-cass",
+      "kind": "institution",
+      "title": "Audience de Marine Le Pen devant la Cour de cassation",
+      "date": "2027-03-04",
+      "summary": "Le député RN Thomas Ménagé dénonce une audience tenue quelques jours avant le premier tour de la présidentielle. L'extrait ne donne pas d'autre précision.",
+      "who": [
+        "marine-le-pen"
+      ],
+      "source": {
+        "title": "Audience de Le Pen devant la Cour de cassation : \"C'est une ingérence sur la vie démocratique\", dénonce le député RN Thomas Ménagé",
+        "publisher": "franceinfo",
+        "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html"
+      },
+      "quote": "prévue le 4 mars 2027",
       "addedBy": "veille claude-haiku-5-5"
     },
     {
