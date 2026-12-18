@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-17T22:13:24.714Z",
+  "updatedAt": "2026-12-18T13:59:42.115Z",
   "items": [
+    {
+      "id": "le-maire-de-saint-denis-bally-bagayoko-refuserait-de-prononc-93c9d2",
+      "claim": "Le maire de Saint-Denis, Bally Bagayoko, refuserait de prononcer le mot « Noël ».",
+      "verdict": "faux",
+      "truth": "L'accusation est infondée : selon l'extrait, elle ne repose sur rien de vérifié, et l'intéressé a répondu à ces accusations.",
+      "spreaders": [],
+      "topic": "autre",
+      "firstSeen": "2026-12-18",
+      "debunks": [
+        {
+          "publisher": "Fake Off (20 Minutes)",
+          "url": "https://www.20minutes.fr/societe/4270487-20261218-saint-denis-bally-bagayoko-accuse-refuser-prononcer-mot-noel-faux?amp%3Bat_campaign=149",
+          "title": "Saint-Denis : Bally Bagayoko, accusé de refuser de prononcer le mot « Noël »… et c’est faux",
+          "date": "2026-12-18",
+          "quote": "Une accusation infondée et à laquelle l’intéressé a répondu"
+        }
+      ]
+    },
     {
       "id": "le-president-de-la-republique-aurait-le-droit-de-changer-de-89c300",
       "claim": "Le président de la République aurait le droit de changer de Premier ministre à tout moment.",
