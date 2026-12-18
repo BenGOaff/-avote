@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-rendez-vous-dem-02-pour-alliance",
+  "at": "2026-12-18T20:48:22.524Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Mélenchon et Le Pen veulent tous les deux un référendum déclenché par pétition",
+    "line": "15 candidats sont nettement pour, 1 seul nettement contre, sur 19 qui ont pris position.",
+    "duo": [
+      "jean-luc-melenchon",
+      "marine-le-pen"
+    ],
+    "cta": "Vois qui propose quoi"
+  },
+  "text": {
+    "x": "Mélenchon et Le Pen d'accord : les citoyens devraient pouvoir déclencher un référendum par pétition. Sur 19 candidats qui ont pris position, un seul est nettement contre. Tu devines lequel ?",
+    "linkedin": "Mélenchon et Le Pen proposent la même mesure : un référendum déclenché par pétition.\nOn ne les attend pas du même côté, et pourtant.\n\nLa mesure : « Les citoyens devraient pouvoir déclencher un référendum par pétition. »\n\nChez Jean-Luc Mélenchon, la formule est : « Créer un Référendum d’initiative citoyenne (RIC) pour proposer ou supprimer une loi, modifier la Constitution ou révoquer les élus ». Chez Marine Le Pen : « Instaurer le Referendum d’Initiative Citoyenne et mettre en place la proportionnelle. »\n\nSur 19 candidats qui ont pris position, 15 sont nettement pour et 1 est nettement contre.\n\nUne mesure qui rassemble autant : doit-elle passer devant les autres réformes des institutions ?\n\n#presidentielle2027",
+    "facebook": "Jean-Luc Mélenchon et Marine Le Pen sont tous les deux nettement pour un référendum que les citoyens pourraient déclencher par pétition. Sur 19 candidats qui ont pris position, 15 sont nettement pour et un seul est nettement contre. Toi, tu signerais la pétition ou pas ? Le test est sur çavote.fr",
+    "instagram": "Mélenchon et Le Pen réclament le même référendum\nLes citoyens devraient pouvoir déclencher un référendum par pétition.\nJean-Luc Mélenchon et Marine Le Pen sont tous les deux nettement pour.\nAu total : 15 candidats nettement pour, 1 nettement contre, sur 19 qui ont pris position.\nQui se range avec eux ? Et qui est seul de l'autre côté ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #referendumdinitiativecitoyenne #RIC"
+  },
+  "target": "/programmes/democratie-et-institutions/referendum-d-initiative-citoyenne",
+  "targetLabel": "Voir qui propose quoi"
+}
