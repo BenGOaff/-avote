@@ -1,7 +1,27 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-18T13:59:42.115Z",
+  "updatedAt": "2026-12-18T22:08:46.469Z",
   "items": [
+    {
+      "id": "les-autoroutes-auraient-ete-privatisees-dans-leur-ensemble-l-3bd14d",
+      "claim": "Les autoroutes auraient été privatisées dans leur ensemble, le réseau appartenant désormais à des intérêts privés.",
+      "verdict": "trompeur",
+      "truth": "Le réseau autoroutier n'a jamais été privatisé. Ce sont les sociétés qui l'exploitent qui ont été privatisées en 2006.",
+      "spreaders": [
+        "Marianne Maximi"
+      ],
+      "topic": "eco",
+      "firstSeen": "2026-12-18",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/autoroutes-ont-elles-vraiment-ete-privatisees-comme-le-suggere-la-deputee-lfi-marianne-maximi/",
+          "title": "Autoroutes : ont-elles vraiment été privatisées comme le suggère la députée LFI Marianne Maximi ?",
+          "date": "2026-12-18",
+          "quote": "Or, le réseau n'a jamais été privatisé, ce sont les sociétés qui l'exploitent qui l'ont été en 2006."
+        }
+      ]
+    },
     {
       "id": "le-maire-de-saint-denis-bally-bagayoko-refuserait-de-prononc-93c9d2",
       "claim": "Le maire de Saint-Denis, Bally Bagayoko, refuserait de prononcer le mot « Noël ».",
