@@ -1,6 +1,6 @@
 {
   "note": "Candidatures annoncées publiquement, avant la liste officielle du Conseil constitutionnel (500 parrainages). Liste tenue à jour automatiquement par la veille : chaque entrée garde la source de l'annonce. Aucune position politique n'est déduite de cette liste.",
-  "collectedAt": "2026-12-16",
+  "collectedAt": "2026-12-19",
   "actors": [
     {
       "slug": "edouard-philippe",
@@ -908,6 +908,19 @@
         "title": "Présidentielle 2027 : Clémentine Autain lâchée par les Ecologistes après l’accord avec LFI",
         "publisher": "20 Minutes",
         "url": "https://www.20minutes.fr/politique/4270377-20261216-presidentielle-2027-clementine-autain-lachee-ecologistes-apres-accord-lfi?amp%3Bat_campaign=149"
+      },
+      "verified": true,
+      "addedBy": "veille claude-sonnet-5-5"
+    },
+    {
+      "slug": "francois-hollande",
+      "name": "François Hollande",
+      "status": "demarche",
+      "since": "2026-12-19",
+      "source": {
+        "title": "Présidentielle 2027 : François Hollande dans un trou de souris",
+        "publisher": "Libération",
+        "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-francois-hollande-dans-un-trou-de-souris-20261219_K57ZCIWCUBHITOVAGDYIA4KUAY/"
       },
       "verified": true,
       "addedBy": "veille claude-sonnet-5-5"
