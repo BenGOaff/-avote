@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-19-rendez-vous-rdv-urne",
+  "at": "2026-12-19T19:57:29.157Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "GLISSE TON BULLETIN",
+    "title": "Présidentielle 2027 : pour qui glisserais-tu un bulletin dans l'urne ?",
+    "line": "Anonyme, un bulletin par connexion, les totaux visibles. Une consultation ouverte à tous, non représentative.",
+    "cta": "Glisse ton bulletin"
+  },
+  "text": {
+    "x": "Présidentielle 2027 : si l'urne était ouverte ce soir, tu glisserais le nom de qui ? Anonyme, un bulletin par connexion. Consultation en ligne non représentative, pas un sondage.",
+    "linkedin": "Présidentielle 2027 : une urne en ligne où chacun peut glisser un bulletin pour le candidat de son choix.\n\nLe principe tient en peu de lignes : le vote est anonyme, il y a un bulletin par connexion, et les totaux sont visibles après coup.\n\nPrécision utile : il s'agit d'une consultation ouverte à tous, non représentative. Ce n'est pas un sondage, et les totaux ne disent rien de l'ensemble des électeurs.\n\nÀ quoi sert alors un tel outil ? À rendre concret un choix qu'on formule souvent en conversation, sans jamais le poser noir sur blanc.\n\nSi tu devais glisser un bulletin aujourd'hui, qu'attendrais-tu de voir dans les totaux ?\n\n#presidentielle2027",
+    "facebook": "Présidentielle 2027 : si tu devais glisser un bulletin dans l'urne, ce serait pour qui ? Sur Ça vote ?, c'est anonyme, un bulletin par connexion, et tu vois les totaux. Consultation ouverte à tous, non représentative, pas un sondage. Tu le dis à table ou tu le gardes pour toi ? Le test est sur çavote.fr",
+    "instagram": "Présidentielle 2027 : tu glisses le bulletin de qui dans l'urne ?\nAnonyme, sans compte à créer.\nUn bulletin par connexion.\nTu vois ensuite les totaux.\nC'est une consultation en ligne ouverte à tous, non représentative : pas un sondage.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #urneelectorale #vote"
+  },
+  "target": "/urne",
+  "targetLabel": "Glisser un bulletin"
+}
