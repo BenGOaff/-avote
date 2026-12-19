@@ -12294,5 +12294,21 @@
     "from": "2",
     "to": "[1,2]",
     "source": "fc5374de071a6def"
+  },
+  {
+    "date": "2026-12-19T11:55:00.144Z",
+    "actor": "francois-hollande",
+    "item": "tra-09",
+    "from": "inconnue",
+    "to": "[-1,-2]",
+    "source": "ec29630948119a15"
+  },
+  {
+    "date": "2026-12-19T11:55:00.144Z",
+    "actor": "francois-hollande",
+    "item": "lib-08",
+    "from": "inconnue",
+    "to": "[-1,-2]",
+    "source": "c3b5252bc299ba25"
   }
 ]

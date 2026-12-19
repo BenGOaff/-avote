@@ -182,10 +182,10 @@
     "model": "claude-sonnet-5-5"
   },
   "juan-branco": {
-    "analysis": "Les positions documentées portent surtout sur les institutions et l'économie. Côté démocratie : référendum d'initiative citoyenne, mandats révocables, abrogation du 49.3, constituante, suppression des régions. Côté économie et santé : nationalisations, rétablissement de l'ISF, baisse des droits de succession pour la plupart des foyers, abolition des mutuelles au profit d'une Sécurité sociale unique. Sur l'Europe, une citation évoque la préparation d'une sortie de l'Union, et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur l'immigration, la justice, l'école, le logement, les transports et les libertés, peu de positions sont documentées dans cette base, et plusieurs thèmes restent donc largement vides.",
-    "remark": "Le programme veut à la fois baisser les prélèvements et nationaliser l'électricité, l'eau, la santé et les autoroutes : le financement global reste à lire de près.",
-    "basedOn": "live-202611020943",
-    "generatedAt": "2026-11-02T09:43:56.949Z",
+    "analysis": "Les positions documentées viennent surtout du programme 2027. Sur les institutions, elles vont vers plus de démocratie directe : référendum d'initiative citoyenne, mandats révocables, abrogation du 49.3, constituante partiellement tirée au sort. Côté économie et santé, le programme prévoit des nationalisations, le rétablissement de l'ISF, une baisse des droits de succession pour 90 % des foyers fiscaux, et la fusion des mutuelles dans une Sécurité sociale unique. Sur l'Europe, une déclaration parle de « se préparer à la sortie de l'Union européenne », et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur la justice et l'immigration, les positions sont plus restrictives : exécution des peines courtes, régularisations sous critères. Plusieurs thèmes restent peu couverts, dont le logement, les transports et les libertés.",
+    "remark": "Le programme propose à la fois de baisser des prélèvements et de nationaliser : le financement global reste à préciser.",
+    "basedOn": "live-202612191200",
+    "generatedAt": "2026-12-19T12:00:50.404Z",
     "model": "claude-sonnet-5-5"
   },
   "emmanuel-dubuisson": {
