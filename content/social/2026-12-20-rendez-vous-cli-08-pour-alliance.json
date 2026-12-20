@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-20-rendez-vous-cli-08-pour-alliance",
+  "at": "2026-12-20T20:17:49.177Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Mélenchon et Le Pen veulent sortir du marché européen de l'électricité",
+    "line": "Ta facture d'électricité réunit deux adversaires. 8 candidats sur 11 sont pour, aucun contre.",
+    "duo": [
+      "jean-luc-melenchon",
+      "marine-le-pen"
+    ],
+    "cta": "Vois qui propose quoi"
+  },
+  "text": {
+    "x": "Ta facture d'électricité réunit Mélenchon et Le Pen : tous deux veulent sortir du marché européen. Sur 11 candidats qui se sont exprimés, 8 sont pour, aucun contre. Tu t'y attendais ?",
+    "linkedin": "Mélenchon et Le Pen sont d'accord sur le prix de l'électricité : on ne les attend pas du même côté.\nLa mesure : fixer le prix de l'électricité en France selon les coûts de production français, hors du marché européen.\n\nSur 11 candidats qui ont pris position, 8 sont nettement pour et aucun n'est nettement contre.\n\nChez Marine Le Pen : « Sortir du marché européen de l’électricité pour retrouver des prix décents. » Chez Jean-Luc Mélenchon, il s'agit de remettre en cause le marché européen de l'énergie, qui indexe le prix sur la production la plus coûteuse.\n\nUn tel consensus apparent sur la facture d'électricité vous surprend-il ?\n\n#presidentielle2027",
+    "facebook": "Jean-Luc Mélenchon et Marine Le Pen sont d'accord : le prix de ton électricité devrait se fixer selon les coûts de production français, hors du marché européen. Sur 11 candidats qui se sont exprimés, 8 sont pour et aucun contre. Toi, tu en penses quoi ? Le test est sur çavote.fr",
+    "instagram": "Mélenchon et Le Pen d'accord sur ta facture d'électricité\nLes deux veulent sortir du marché européen de l'électricité.\nMarine Le Pen : « Sortir du marché européen de l’électricité pour retrouver des prix décents. »\nSur 11 candidats qui ont pris position, 8 sont nettement pour, aucun nettement contre.\nQui sont les autres ? Leurs phrases exactes sont sur le site.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #prixelectricite #marcheeuropeen"
+  },
+  "target": "/programmes/climat-et-energie/prix-de-l-electricite-et-marche-europeen",
+  "targetLabel": "Voir qui propose quoi"
+}
