@@ -12294,5 +12294,66 @@
     "from": "2",
     "to": "[1,2]",
     "source": "fc5374de071a6def"
+  },
+  {
+    "date": "2026-12-14T17:39:12.493Z",
+    "actor": "raphael-glucksman",
+    "item": "tra-02",
+    "from": "inconnue",
+    "to": "[1,2]",
+    "source": "76f353c6bbc86994"
+  },
+  {
+    "date": "2026-12-14T17:39:12.493Z",
+    "actor": "raphael-glucksman",
+    "item": "eco-07",
+    "from": "inconnue",
+    "to": "[-1,0]",
+    "source": "46992966fa6399c8"
+  },
+  {
+    "date": "2026-12-14T17:39:12.493Z",
+    "actor": "raphael-glucksman",
+    "item": "eco-11",
+    "from": "inconnue",
+    "to": "[1,2]",
+    "source": "846ba5b7573c3f66"
+  },
+  {
+    "date": "2026-12-14T17:39:12.493Z",
+    "actor": "raphael-glucksman",
+    "item": "edu-04",
+    "from": "inconnue",
+    "to": "2",
+    "source": "cd50f64e3b5fbd59"
+  },
+  {
+    "date": "2026-12-14T17:39:12.493Z",
+    "actor": "raphael-glucksman",
+    "item": "lib-02",
+    "from": "inconnue",
+    "to": "2",
+    "source": "6a18ec3c35efaf24"
+  },
+  {
+    "date": "2026-12-14T17:44:28.452Z",
+    "actor": "eric-zemmour",
+    "item": "tra-02",
+    "from": "1",
+    "to": "[1,2]"
+  },
+  {
+    "date": "2026-12-14T17:44:28.452Z",
+    "actor": "raphael-glucksmann",
+    "item": "tra-02",
+    "from": "1",
+    "to": "[1,2]"
+  },
+  {
+    "date": "2026-12-14T17:44:40.036Z",
+    "actor": "jean-luc-melenchon",
+    "item": "lib-02",
+    "from": "-1",
+    "to": "[-2,-1]"
   }
 ]

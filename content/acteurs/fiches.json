@@ -182,10 +182,10 @@
     "model": "claude-sonnet-5-5"
   },
   "juan-branco": {
-    "analysis": "Les positions documentées portent surtout sur les institutions et l'économie. Côté démocratie : référendum d'initiative citoyenne, mandats révocables, abrogation du 49.3, constituante, suppression des régions. Côté économie et santé : nationalisations, rétablissement de l'ISF, baisse des droits de succession pour la plupart des foyers, abolition des mutuelles au profit d'une Sécurité sociale unique. Sur l'Europe, une citation évoque la préparation d'une sortie de l'Union, et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur l'immigration, la justice, l'école, le logement, les transports et les libertés, peu de positions sont documentées dans cette base, et plusieurs thèmes restent donc largement vides.",
-    "remark": "Le programme veut à la fois baisser les prélèvements et nationaliser l'électricité, l'eau, la santé et les autoroutes : le financement global reste à lire de près.",
-    "basedOn": "live-202611020943",
-    "generatedAt": "2026-11-02T09:43:56.949Z",
+    "analysis": "Les positions documentées viennent surtout du programme 2027, avec deux déclarations sur l'Europe. Sur les institutions, le programme propose le référendum d'initiative citoyenne, le mandat révocable, l'abrogation du 49.3 et une assemblée constituante. Côté économie et social, il combine nationalisations, rétablissement de l'ISF et baisse des droits de succession pour 90 % des foyers fiscaux. Il prévoit aussi une sécurité sociale unique à la place des mutuelles. Sur l'Europe, une déclaration dit qu'il faut « se préparer à la sortie de l'Union européenne », et le programme vise l'arrêt des livraisons d'armes à l'Ukraine. Sur l'immigration, la régularisation passe par des critères d'intégration. Pour la plupart des thèmes, il manque encore des positions explicites.",
+    "remark": "Le programme propose à la fois de supprimer les régions et de nationaliser l'électricité : l'addition du financement reste à lire.",
+    "basedOn": "live-202612141744",
+    "generatedAt": "2026-12-14T17:44:44.503Z",
     "model": "claude-sonnet-5-5"
   },
   "emmanuel-dubuisson": {
@@ -200,6 +200,13 @@
     "remark": "Les pièces sont détaillées sur l'abattage et la chasse. Sur les loyers, les retraites et les impôts, on n'a rien trouvé.",
     "basedOn": "live-202611020943",
     "generatedAt": "2026-11-02T09:44:06.048Z",
+    "model": "claude-sonnet-5-5"
+  },
+  "raphael-glucksman": {
+    "analysis": "Sur les services publics, la position codée va vers davantage de moyens : « Nous redonnerons à l’école, à l’hôpital, aux services publics les moyens de tenir leur promesse. » Sur l’énergie, les extraits citent un chèque énergie et un « moratoire sur les hausses de taxes sur l’électricité », et la position sur une baisse des taxes est classée entre « plutôt opposé » et « position intermédiaire ». Sur les salaires, il est question d’une baisse de la CSG sur les bas salaires. Pour l’école privée sous contrat, il défend la « conditionnalité des aides au privé » liée à la mixité sociale. Sur les réseaux sociaux, la position du parti est l’interdiction aux moins de 15 ans. Sur la plupart des autres thèmes, dont l’immigration, les retraites, le climat, l’Europe et les institutions, on n’a pas trouvé de position explicite.",
+    "remark": "Un moratoire sur les hausses n’est pas une baisse des taxes. Le codage et la citation le disent chacun à leur façon.",
+    "basedOn": "live-202612141744",
+    "generatedAt": "2026-12-14T17:44:53.373Z",
     "model": "claude-sonnet-5-5"
   }
 }
