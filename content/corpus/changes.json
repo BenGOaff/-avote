@@ -12294,5 +12294,119 @@
     "from": "2",
     "to": "[1,2]",
     "source": "fc5374de071a6def"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "tra-01",
+    "from": "inconnue",
+    "to": "[1,2]",
+    "source": "5d67302a838c8a94"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "tra-11",
+    "from": "inconnue",
+    "to": "-2",
+    "source": "ec714693a1d97f6f"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "tra-04",
+    "from": "inconnue",
+    "to": "2",
+    "source": "095c02b016180ac6"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "imm-03",
+    "from": "inconnue",
+    "to": "[-1,-2]",
+    "source": "99ab8feb402dbd7e"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "imm-06",
+    "from": "inconnue",
+    "to": "[-1,-2]",
+    "source": "7d599acc3c1a2a44"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "sec-04",
+    "from": "inconnue",
+    "to": "-2",
+    "source": "3269f5b3000c23f9"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "sec-05",
+    "from": "inconnue",
+    "to": "[1,2]",
+    "source": "d167f4eafe753db7"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "dem-02",
+    "from": "inconnue",
+    "to": "2",
+    "source": "28a9c19e6e76205a"
+  },
+  {
+    "date": "2026-12-16T17:04:44.022Z",
+    "actor": "clementine-autain",
+    "item": "dem-09",
+    "from": "inconnue",
+    "to": "-2",
+    "source": "fb1b26b8939e8aa0"
+  },
+  {
+    "date": "2026-12-16T17:14:28.055Z",
+    "actor": "raphael-glucksmann",
+    "item": "tra-11",
+    "from": "-1",
+    "to": "[-2,-1]"
+  },
+  {
+    "date": "2026-12-16T17:14:36.070Z",
+    "actor": "nathalie-arthaud",
+    "item": "tra-04",
+    "from": "1",
+    "to": "[1,2]"
+  },
+  {
+    "date": "2026-12-16T17:14:54.629Z",
+    "actor": "jean-luc-melenchon",
+    "item": "sec-04",
+    "from": "-2",
+    "to": "[-2,-1]"
+  },
+  {
+    "date": "2026-12-16T17:15:01.871Z",
+    "actor": "marine-le-pen",
+    "item": "sec-05",
+    "from": "-2",
+    "to": "[-2,-1]"
+  },
+  {
+    "date": "2026-12-16T17:15:01.871Z",
+    "actor": "fabien-roussel",
+    "item": "sec-05",
+    "from": "2",
+    "to": "[1,2]"
+  },
+  {
+    "date": "2026-12-16T17:15:10.424Z",
+    "actor": "dominique-de-villepin",
+    "item": "dem-09",
+    "from": "-2",
+    "to": "[-2,-1]"
   }
 ]
