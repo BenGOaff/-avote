@@ -12294,5 +12294,36 @@
     "from": "2",
     "to": "[1,2]",
     "source": "fc5374de071a6def"
+  },
+  {
+    "date": "2026-12-07T11:44:31.918Z",
+    "actor": "raphael-glucksman",
+    "item": "tra-01",
+    "from": "inconnue",
+    "to": "[0,1]",
+    "source": "574335feba9507d1"
+  },
+  {
+    "date": "2026-12-07T11:44:31.918Z",
+    "actor": "raphael-glucksman",
+    "item": "tra-11",
+    "from": "inconnue",
+    "to": "[-1,0]",
+    "source": "574335feba9507d1"
+  },
+  {
+    "date": "2026-12-07T11:44:31.918Z",
+    "actor": "raphael-glucksman",
+    "item": "edu-04",
+    "from": "inconnue",
+    "to": "2",
+    "source": "cd50f64e3b5fbd59"
+  },
+  {
+    "date": "2026-12-07T11:51:08.693Z",
+    "actor": "raphael-glucksmann",
+    "item": "tra-11",
+    "from": "-1",
+    "to": "[-2,-1]"
   }
 ]

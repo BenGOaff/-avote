@@ -182,10 +182,10 @@
     "model": "claude-sonnet-5-5"
   },
   "juan-branco": {
-    "analysis": "Les positions documentées portent surtout sur les institutions et l'économie. Côté démocratie : référendum d'initiative citoyenne, mandats révocables, abrogation du 49.3, constituante, suppression des régions. Côté économie et santé : nationalisations, rétablissement de l'ISF, baisse des droits de succession pour la plupart des foyers, abolition des mutuelles au profit d'une Sécurité sociale unique. Sur l'Europe, une citation évoque la préparation d'une sortie de l'Union, et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur l'immigration, la justice, l'école, le logement, les transports et les libertés, peu de positions sont documentées dans cette base, et plusieurs thèmes restent donc largement vides.",
-    "remark": "Le programme veut à la fois baisser les prélèvements et nationaliser l'électricité, l'eau, la santé et les autoroutes : le financement global reste à lire de près.",
-    "basedOn": "live-202611020943",
-    "generatedAt": "2026-11-02T09:43:56.949Z",
+    "analysis": "Les positions documentées viennent presque toutes du programme 2027. Sur les institutions, le programme prévoit le référendum d'initiative citoyenne, le mandat révocable, l'abrogation du 49.3 et une constituante. Sur l'économie, il annonce des nationalisations (électricité, eau, santé, télécoms, autoroutes), le rétablissement de l'ISF et la fin des droits de succession pour 90 % des foyers fiscaux. Sur l'Europe, une déclaration évoque la préparation d'une sortie de l'Union, et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur la sécurité, la justice et l'immigration, les positions sont rares ; plusieurs thèmes restent peu couverts.",
+    "remark": "Le programme promet la fin des droits de succession pour 90 % des foyers et des nationalisations en série ; le chiffrage d'ensemble reste à trouver.",
+    "basedOn": "live-202612071151",
+    "generatedAt": "2026-12-07T11:51:17.270Z",
     "model": "claude-sonnet-5-5"
   },
   "emmanuel-dubuisson": {
