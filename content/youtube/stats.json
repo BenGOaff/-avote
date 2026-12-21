@@ -6104,6 +6104,617 @@
      "last": "2026-10-04"
     }
    }
+  },
+  {
+   "date": "2026-12-21",
+   "channels": {
+    "UCar0yo-PpeMk51m116826pQ": {
+     "s": 380000,
+     "v": 213326113,
+     "n": 5716,
+     "last": "2026-12-21"
+    },
+    "UCCCPCZNChQdGa9EkATeye4g": {
+     "s": 8820000,
+     "v": 4384453485,
+     "n": 152599,
+     "last": "2026-12-21"
+    },
+    "UC1UUvhau_2V8ETvHfwkUQwg": {
+     "s": 204000,
+     "v": 92109180,
+     "n": 2890,
+     "last": "2026-12-20"
+    },
+    "UCdnaDhU-LDQrIEEmSIfq0-Q": {
+     "s": 1210000,
+     "v": 344338131,
+     "n": 4663,
+     "last": "2026-12-19"
+    },
+    "UCHGFbA0KWBgf6gMbyUCZeCQ": {
+     "s": 498000,
+     "v": 147399743,
+     "n": 6016,
+     "last": "2026-12-20"
+    },
+    "UCGvjUWz3mGV9cssraATuEsw": {
+     "s": 736000,
+     "v": 516324216,
+     "n": 7908,
+     "last": "2026-12-21"
+    },
+    "UCqgrelsJF19-0cwCwiKULuA": {
+     "s": 217000,
+     "v": 30212582,
+     "n": 202,
+     "last": "2026-12-02"
+    },
+    "UCfidGlehytwCvV3qlsX5uVQ": {
+     "s": 201000,
+     "v": 40817075,
+     "n": 938,
+     "last": "2026-12-16"
+    },
+    "UCJldRgT_D7Am-ErRHQZ90uw": {
+     "s": 1460000,
+     "v": 2292663938,
+     "n": 54143,
+     "last": "2026-12-21"
+    },
+    "UC11tPrPcudLv8J2ladG2DsA": {
+     "s": 22400,
+     "v": 1744264,
+     "n": 563,
+     "last": "2026-12-12"
+    },
+    "UCIWw8PPP5OPNkDCLBrG9zVA": {
+     "s": 263000,
+     "v": 40179630,
+     "n": 4894,
+     "last": "2026-12-20"
+    },
+    "UCd5DKToXYTKAQ6khzewww2g": {
+     "s": 931000,
+     "v": 220664671,
+     "n": 10818,
+     "last": "2026-12-21"
+    },
+    "UCQd5LYcykaFeZtjDaP3bNSA": {
+     "s": 364000,
+     "v": 283296638,
+     "n": 21587,
+     "last": "2026-12-21"
+    },
+    "UCkgO4A3Fzm5D9Xu1Y_4vCKQ": {
+     "s": 477000,
+     "v": 59551021,
+     "n": 261,
+     "last": "2026-12-19"
+    },
+    "UCbXWhsd805LfcbAy7xL9d-A": {
+     "s": 544000,
+     "v": 214928014,
+     "n": 4443,
+     "last": "2026-12-21"
+    },
+    "UCO6K_kkdP-lnSCiO3tPx7WA": {
+     "s": 1160000,
+     "v": 923049847,
+     "n": 33921,
+     "last": "2026-12-21"
+    },
+    "UC9x4Iyu-D257P0P-VDRwSzw": {
+     "s": 131000,
+     "v": 56398741,
+     "n": 1548,
+     "last": "2026-12-21"
+    },
+    "UCgGb7tN3tIH5_Kk05D1J_bA": {
+     "s": 655000,
+     "v": 834238625,
+     "n": 41564,
+     "last": "2026-12-21"
+    },
+    "UCESTwDXpoMgiYBHipMdKTkQ": {
+     "s": 1040000,
+     "v": 667132100,
+     "n": 63676,
+     "last": "2026-12-21"
+    },
+    "UC8-FN_ftL-crIaXMouuykyQ": {
+     "s": 62900,
+     "v": 8076205,
+     "n": 1440,
+     "last": "2026-12-21"
+    },
+    "UCb0xB4NwoAANhxikOjw3Tnw": {
+     "s": 10900,
+     "v": 8352638,
+     "n": 1101,
+     "last": "2026-12-19"
+    },
+    "UCp2kK3DyhpgFOdILF3BBC9A": {
+     "s": 209000,
+     "v": 88034463,
+     "n": 5460,
+     "last": "2026-12-20"
+    },
+    "UCW2QcKZiU8aUGg4yxCIditg": {
+     "s": 2340000,
+     "v": 1226758507,
+     "n": 138035,
+     "last": "2026-12-21"
+    },
+    "UCewhc0fvja891XkpIPGRMxQ": {
+     "s": 2260000,
+     "v": 1693439778,
+     "n": 14342,
+     "last": "2026-12-21"
+    },
+    "UCrpsdF7UreiF-2r5Jp0YpRg": {
+     "s": 293000,
+     "v": 171544196,
+     "n": 22172,
+     "last": "2026-12-21"
+    },
+    "UCysox6U9HnqgCiJ-Pd-Jy_w": {
+     "s": 584000,
+     "v": 294238005,
+     "n": 5810,
+     "last": "2026-12-21"
+    },
+    "UCXKJrYczY2_fJEZgFPGY0HQ": {
+     "s": 669000,
+     "v": 592226868,
+     "n": 45272,
+     "last": "2026-12-21"
+    },
+    "UCIMGfEAERXjmWwQeg15BFsg": {
+     "s": 2310000,
+     "v": 2037329648,
+     "n": 183335,
+     "last": "2026-12-21"
+    },
+    "UC3lacWBPVK-JfmGyyHx4AAw": {
+     "s": 600000,
+     "v": 154368297,
+     "n": 4520,
+     "last": "2026-12-21"
+    },
+    "UCyamXi0qEQJghCjJbj__aWQ": {
+     "s": 1090000,
+     "v": 337584196,
+     "n": 6790,
+     "last": "2026-12-21"
+    },
+    "UC__xRB5L4toU9yYawt_lIKg": {
+     "s": 1740000,
+     "v": 559213241,
+     "n": 2497,
+     "last": "2026-12-20"
+    },
+    "UCPplJEsqnAH_8s8qvyI3BEw": {
+     "s": 322000,
+     "v": 70274640,
+     "n": 582,
+     "last": "2026-12-18"
+    },
+    "UCx9ygIxPfYR05kY92KzvbvA": {
+     "s": 170000,
+     "v": 55376700,
+     "n": 2282,
+     "last": "2026-12-20"
+    },
+    "UCmbhrKMU_X7Gi47bZEEajEQ": {
+     "s": 479000,
+     "v": 115183306,
+     "n": 777,
+     "last": "2026-12-20"
+    },
+    "UCD25QI36ly-8hWm9OPOz7aw": {
+     "s": 252000,
+     "v": 181397936,
+     "n": 13788,
+     "last": "2026-12-20"
+    },
+    "UCvg4_wSz4Cmo4xRPXaKU47A": {
+     "s": 1060000,
+     "v": 470632890,
+     "n": 13243,
+     "last": "2026-12-21"
+    },
+    "UCfHn_8-ehdem86fEvlFg-Gw": {
+     "s": 2140000,
+     "v": 3889255950,
+     "n": 24891,
+     "last": "2026-12-21"
+    },
+    "UCpi-4daExRSchtsJzO06rwA": {
+     "s": 875000,
+     "v": 421948764,
+     "n": 2113,
+     "last": "2026-12-20"
+    },
+    "UCCDz_XYeKWd0OIyjp95dqyQ": {
+     "s": 1000000,
+     "v": 574349105,
+     "n": 19383,
+     "last": "2026-12-20"
+    },
+    "UCEFGCs68E9Vr5te5qZuJsbg": {
+     "s": 640000,
+     "v": 84814153,
+     "n": 425,
+     "last": "2026-12-21"
+    },
+    "UCTa1bPArjpvNMgSHAb_pflA": {
+     "s": 820000,
+     "v": 335872402,
+     "n": 49659,
+     "last": "2026-12-21"
+    },
+    "UCT67YOMntJxfRnO_9bXDpvw": {
+     "s": 1440000,
+     "v": 500202593,
+     "n": 5499,
+     "last": "2026-12-21"
+    },
+    "UC1yLBhh8eDSPm-_Hgz8AvNA": {
+     "s": 90900,
+     "v": 30865062,
+     "n": 3063,
+     "last": "2026-12-21"
+    },
+    "UCCDPdHuBGfjMxlM3xZANgGQ": {
+     "s": 136000,
+     "v": 22581907,
+     "n": 876,
+     "last": "2026-12-18"
+    },
+    "UCXwDLMDV86ldKoFVc_g8P0g": {
+     "s": 2720000,
+     "v": 1988506615,
+     "n": 85992,
+     "last": "2026-12-21"
+    },
+    "UCYpRDnhk5H8h16jpS84uqsA": {
+     "s": 2290000,
+     "v": 781640801,
+     "n": 5602,
+     "last": "2026-12-21"
+    },
+    "UCnIWNujSpiiuH29-TBCz9aw": {
+     "s": 510000,
+     "v": 261697329,
+     "n": 2783,
+     "last": "2026-12-20"
+    },
+    "UCSKdvgqdnj72_SLggp7BDTg": {
+     "s": 2910000,
+     "v": 1828234160,
+     "n": 16195,
+     "last": "2026-12-21"
+    },
+    "UC4V5osIDMjFwtCRxMm2e0LA": {
+     "s": 166000,
+     "v": 39662297,
+     "n": 1359,
+     "last": "2026-12-18"
+    },
+    "UC9gcw8-7IzzaosI4c0KCP0g": {
+     "s": 706000,
+     "v": 83233143,
+     "n": 270,
+     "last": "2026-12-19"
+    },
+    "UCAcAnMF0OrCtUep3Y4M-ZPw": {
+     "s": 3860000,
+     "v": 1815232203,
+     "n": 6082,
+     "last": "2026-12-21"
+    },
+    "UCUo1RqYV8tGjV38sQ8S5p9A": {
+     "s": 2040000,
+     "v": 302864098,
+     "n": 526,
+     "last": "2026-12-20"
+    },
+    "UCPiye7__vJMKdBxebtERd7g": {
+     "s": 457000,
+     "v": 54759926,
+     "n": 413,
+     "last": "2026-12-19"
+    },
+    "UCZkgWp0kovymbqDV24t0RaA": {
+     "s": 340000,
+     "v": 18165835,
+     "n": 23,
+     "last": "2026-10-08"
+    },
+    "UCYkZbyXcVmtdRUpCBi713vw": {
+     "s": 280000,
+     "v": 63402705,
+     "n": 491,
+     "last": "2026-12-19"
+    },
+    "UC7sXGI8p8PvKosLWagkK9wQ": {
+     "s": 462000,
+     "v": 26925849,
+     "n": 141,
+     "last": "2026-12-05"
+    },
+    "UCWtD8JN9hkxL5TJL_ktaNZA": {
+     "s": 422000,
+     "v": 51104618,
+     "n": 1086,
+     "last": "2026-12-20"
+    },
+    "UC8S67r_w5xSQJZpWxPFdisQ": {
+     "s": 227000,
+     "v": 17968028,
+     "n": 139,
+     "last": "2026-12-13"
+    },
+    "UCoDttl6w1T-Stuw_pvNOvLA": {
+     "s": 9860,
+     "v": 2055725,
+     "n": 248,
+     "last": "2026-12-20"
+    },
+    "UCIQGSp79vVch0vO3Efqif_w": {
+     "s": 250000,
+     "v": 85189929,
+     "n": 1279,
+     "last": "2026-11-23"
+    },
+    "UCI-8QMy9n3I5Pv6mTmXoAXA": {
+     "s": 1710000,
+     "v": 158704550,
+     "n": 374,
+     "last": "2026-12-18"
+    },
+    "UC_NukSq2ve_AHVAz_9ikTDg": {
+     "s": 171000,
+     "v": 40347785,
+     "n": 137,
+     "last": "2024-03-23"
+    },
+    "UC9hHeywcPBnLglqnQRaNShQ": {
+     "s": 334000,
+     "v": 32979933,
+     "n": 468,
+     "last": "2026-12-15"
+    },
+    "UCyVYj4HdtEbcMngyD6_OLzg": {
+     "s": 13500,
+     "v": 275649,
+     "n": 73,
+     "last": "2026-12-21"
+    },
+    "UCMOrzCo7Jdp6qqEX24CXuog": {
+     "s": 211000,
+     "v": 18928418,
+     "n": 173,
+     "last": "2026-12-20"
+    },
+    "UCRkuLQabW1hsihpZuHJSbEA": {
+     "s": 4710,
+     "v": 484173,
+     "n": 109,
+     "last": "2026-12-15"
+    },
+    "UCqv_wXmLSFtTDA39HQaLssQ": {
+     "s": 98000,
+     "v": 12062056,
+     "n": 237,
+     "last": "2026-12-17"
+    },
+    "UClaa_CwoQEmSo9Mb_M1f91g": {
+     "s": 688000,
+     "v": 337685517,
+     "n": 2758,
+     "last": "2026-12-20"
+    },
+    "UCjTbZBXEw-gplUAnMXLYHpg": {
+     "s": 502000,
+     "v": 142944285,
+     "n": 604,
+     "last": "2026-12-18"
+    },
+    "UCyJDHgrsUKuWLe05GvC2lng": {
+     "s": 333000,
+     "v": 14784517,
+     "n": 167,
+     "last": "2026-12-09"
+    },
+    "UCAoUBng0Mfu0qn4lPimS6MA": {
+     "s": 319000,
+     "v": 35520174,
+     "n": 97,
+     "last": "2026-12-15"
+    },
+    "UCk-_PEY3iC6DIGJKuoEe9bw": {
+     "s": 1350000,
+     "v": 493844904,
+     "n": 2327,
+     "last": "2026-12-19"
+    },
+    "UCU3z3px1_RCqYBwrs8LJVWg": {
+     "s": 240000,
+     "v": 118586851,
+     "n": 1493,
+     "last": "2026-12-21"
+    },
+    "UCJZ-hXrLYUFHBnkM0Vb2mqw": {
+     "s": 24100,
+     "v": 452138,
+     "n": 132,
+     "last": "2026-02-21"
+    },
+    "UCVeMw72tepFl1Zt5fvf9QKQ": {
+     "s": 432000,
+     "v": 34558362,
+     "n": 302,
+     "last": "2026-12-21"
+    },
+    "UCJEJTYYZkYjLnGCgRDqnIGA": {
+     "s": 125000,
+     "v": 21018421,
+     "n": 560,
+     "last": "2026-12-03"
+    },
+    "UCLuLxfwPrxe4wUPkdYM_VDA": {
+     "s": 594000,
+     "v": 285201166,
+     "n": 5837,
+     "last": "2026-12-21"
+    },
+    "UCDn6zvBZNEWUv44xjgELicA": {
+     "s": 43200,
+     "v": 5581220,
+     "n": 343,
+     "last": "2026-12-18"
+    },
+    "UCq9xMn8vudIEJpJ_orJryRg": {
+     "s": 205000,
+     "v": 52279534,
+     "n": 1999,
+     "last": "2026-12-21"
+    },
+    "UC2XZY-bjIEmyLZ9MPJQytZg": {
+     "s": 46700,
+     "v": 17417564,
+     "n": 549,
+     "last": "2026-12-21"
+    },
+    "UCU0FhLr6fr7U9GOn6OiQHpQ": {
+     "s": 343000,
+     "v": 29460350,
+     "n": 86,
+     "last": "2026-11-30"
+    },
+    "UC2vHCf5H8i_5WTWmdDvIK2Q": {
+     "s": 33100,
+     "v": 19353478,
+     "n": 58,
+     "last": "2026-07-14"
+    },
+    "UCpGdJo_WsBhAUf1WA2SYcIQ": {
+     "s": 238000,
+     "v": 26394310,
+     "n": 583,
+     "last": "2026-12-20"
+    },
+    "UC2ijB3_Fg2pIW1g6FeIiYKA": {
+     "s": 131000,
+     "v": 27548729,
+     "n": 875,
+     "last": "2026-12-20"
+    },
+    "UCOcDPuYTuxoRBtfmTBXtqBA": {
+     "s": 12600,
+     "v": 2570476,
+     "n": 311,
+     "last": "2026-12-20"
+    },
+    "UCZsh-MrJftAOP_-ZgRgLScw": {
+     "s": 9540,
+     "v": 1675909,
+     "n": 883,
+     "last": "2026-12-20"
+    },
+    "UCIh7PDUAP226Pa_NtjN9Jqw": {
+     "s": 3890000,
+     "v": 2949009476,
+     "n": 6394,
+     "last": "2026-12-21"
+    },
+    "UCMFcMhePnH4onVHt2-ItPZw": {
+     "s": 401000,
+     "v": 15702446,
+     "n": 56,
+     "last": "2025-05-12"
+    },
+    "UCq-8pBMM3I40QlrhM9ExXJQ": {
+     "s": 312000,
+     "v": 69600373,
+     "n": 1028,
+     "last": "2026-12-18"
+    },
+    "UCfA5DnCDX3Ixy5QOAMGtBlA": {
+     "s": 234000,
+     "v": 69503483,
+     "n": 3997,
+     "last": "2026-12-21"
+    },
+    "UCMIpCiZdVlMoqfra4hT6d4Q": {
+     "s": 56500,
+     "v": 10906241,
+     "n": 437,
+     "last": "2026-12-21"
+    },
+    "UC76pM1Auet3YolJ5vYLeINQ": {
+     "s": 37100,
+     "v": 941329,
+     "n": 94,
+     "last": "2026-12-20"
+    },
+    "UCQgWpmt02UtJkyO32HGUASQ": {
+     "s": 1340000,
+     "v": 294685221,
+     "n": 470,
+     "last": "2026-12-15"
+    },
+    "UChq7IIJgKBr5cElD44Q6PlA": {
+     "s": 447000,
+     "v": 93804989,
+     "n": 1850,
+     "last": "2026-12-20"
+    },
+    "UCr_3nQ4eRCwm_XUDpf62MAg": {
+     "s": 344000,
+     "v": 26427783,
+     "n": 360,
+     "last": "2026-12-02"
+    },
+    "UC7LNwiZKfwZmYj_RAWxjkKw": {
+     "s": 9570,
+     "v": 2088956,
+     "n": 231,
+     "last": "2021-08-04"
+    },
+    "UCtjc5x0RIiTsdYS4IFMjCGQ": {
+     "s": 22900,
+     "v": 5405615,
+     "n": 859,
+     "last": "2026-11-20"
+    },
+    "UC1EacOJoqsKaYxaDomTCTEQ": {
+     "s": 218000,
+     "v": 10704380,
+     "n": 117,
+     "last": "2026-11-16"
+    },
+    "UCXHWT_QoQSsdGXbqF0hAMtg": {
+     "s": 46400,
+     "v": 4033550,
+     "n": 347,
+     "last": "2026-12-18"
+    },
+    "UCWS3mpxBmS9HXBcKymKfCRA": {
+     "s": 279000,
+     "v": 67356803,
+     "n": 342,
+     "last": "2026-11-07"
+    },
+    "UCX33oHPsFlI8nhR6524-_Jg": {
+     "s": 88300,
+     "v": 17210707,
+     "n": 430,
+     "last": "2026-10-04"
+    }
+   }
   }
  ],
  "meta": {
