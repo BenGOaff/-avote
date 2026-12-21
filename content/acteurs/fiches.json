@@ -182,10 +182,10 @@
     "model": "claude-sonnet-5-5"
   },
   "juan-branco": {
-    "analysis": "Les positions documentées portent surtout sur les institutions et l'économie. Côté démocratie : référendum d'initiative citoyenne, mandats révocables, abrogation du 49.3, constituante, suppression des régions. Côté économie et santé : nationalisations, rétablissement de l'ISF, baisse des droits de succession pour la plupart des foyers, abolition des mutuelles au profit d'une Sécurité sociale unique. Sur l'Europe, une citation évoque la préparation d'une sortie de l'Union, et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur l'immigration, la justice, l'école, le logement, les transports et les libertés, peu de positions sont documentées dans cette base, et plusieurs thèmes restent donc largement vides.",
-    "remark": "Le programme veut à la fois baisser les prélèvements et nationaliser l'électricité, l'eau, la santé et les autoroutes : le financement global reste à lire de près.",
-    "basedOn": "live-202611020943",
-    "generatedAt": "2026-11-02T09:43:56.949Z",
+    "analysis": "Les positions documentées viennent surtout du programme 2027, avec deux déclarations sur l'Europe. Sur les institutions, il est favorable au référendum d'initiative citoyenne, aux mandats révocables, à la suppression du 49.3 et à une constituante. Sur l'économie, le programme associe nationalisations, rétablissement de l'ISF, baisse des droits de succession pour 90 % des foyers fiscaux et réduction des cotisations financée par une TVA sociale. Sur l'Europe, il se dit favorable à une préparation de la sortie de l'Union et opposé aux livraisons d'armes à l'Ukraine. Sur la sécurité et l'immigration, il demande l'exécution des peines courtes, un récépissé de contrôle d'identité et des régularisations conditionnées. Les positions manquent dans plusieurs thèmes, dont le logement et les transports, la laïcité et les libertés.",
+    "remark": "Le programme veut à la fois baisser les prélèvements pour la plupart et nationaliser l'électricité, l'eau et la santé : le financement reste à lire de près.",
+    "basedOn": "live-202612210913",
+    "generatedAt": "2026-12-21T09:13:21.660Z",
     "model": "claude-sonnet-5-5"
   },
   "emmanuel-dubuisson": {
@@ -200,6 +200,13 @@
     "remark": "Les pièces sont détaillées sur l'abattage et la chasse. Sur les loyers, les retraites et les impôts, on n'a rien trouvé.",
     "basedOn": "live-202611020943",
     "generatedAt": "2026-11-02T09:44:06.048Z",
+    "model": "claude-sonnet-5-5"
+  },
+  "raphael-glucksman": {
+    "analysis": "Sur les retraites, les citations documentées écartent un retour à 60 ans (« ça sera 62 ») et un relèvement au-delà de 64 ans. Côté fiscalité, il est favorable à une contribution exceptionnelle sur les patrimoines de plus de 100 millions d'euros, et à des droits de succession plus élevés sur les gros héritages, avec une baisse des cotisations pour les salariés. Sur l'école, il défend la conditionnalité des aides au privé et le recrutement d'enseignants ; sur le logement, le maintien de l'obligation de logements sociaux et plus de construction ; sur les franchises médicales, une position entre intermédiaire et favorable à leur suppression. Une position sur les réseaux sociaux vient du parti, non de lui. Pour la sécurité, l'immigration, le climat, l'Europe ou les institutions, on n'a pas trouvé de position explicite.",
+    "remark": "La même phrase, « ça sera 62 », sert de citation à deux positions opposées : elle ne donne pas la même information selon la question posée.",
+    "basedOn": "live-202612210913",
+    "generatedAt": "2026-12-21T09:13:25.227Z",
     "model": "claude-sonnet-5-5"
   }
 }
