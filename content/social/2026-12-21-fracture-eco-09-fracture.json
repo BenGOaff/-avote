@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-21-fracture-eco-09-fracture",
+  "at": "2026-12-21T16:11:38.891Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "FONCTIONNAIRES : QUI TRANCHE ?",
+    "title": "Moins de fonctionnaires ? Attal et Zemmour disent oui, Mélenchon et Roussel non",
+    "line": "Sur 14 candidats à la présidentielle qui se sont prononcés, 5 sont nettement pour et 5 nettement contre.",
+    "yes": [
+      "gabriel-attal",
+      "bruno-retailleau",
+      "david-lisnard",
+      "eric-zemmour",
+      "xavier-bertrand"
+    ],
+    "no": [
+      "jean-luc-melenchon",
+      "fabien-roussel",
+      "nathalie-arthaud",
+      "selma-labib",
+      "francois-asselineau"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Moins d'agents publics (État, mairies, hôpitaux) ? Attal, Retailleau et Zemmour sont pour. Mélenchon, Roussel et Arthaud sont contre. Tu te ranges avec qui ?",
+    "linkedin": "Faut-il réduire le nombre d'agents publics ? Gabriel Attal et Fabien Roussel ne répondent pas pareil.\n\nL'affirmation soumise aux candidats : le nombre d'agents publics (État, collectivités, hôpitaux) devrait baisser. 14 candidats à la présidentielle se sont prononcés.\n\nNettement pour, ils sont 5 : Gabriel Attal, Bruno Retailleau, David Lisnard, Éric Zemmour et Xavier Bertrand.\n\nNettement contre, ils sont 5 aussi : Jean-Luc Mélenchon, Fabien Roussel, Nathalie Arthaud, Selma Labib et François Asselineau.\n\nLe périmètre est large : l'État, les collectivités et les hôpitaux. Quand on parle de baisse des effectifs publics, à quel service pense-t-on en premier ?",
+    "facebook": "Moins d'agents publics dans l'État, les mairies et les hôpitaux ? Parmi les 14 candidats à la présidentielle qui se sont prononcés, Attal, Retailleau, Lisnard, Zemmour et Bertrand sont nettement pour. Mélenchon, Roussel, Arthaud, Labib et Asselineau sont nettement contre. Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Moins de fonctionnaires : Attal et Zemmour pour, Mélenchon et Roussel contre\nLa question : le nombre d'agents publics (État, collectivités, hôpitaux) devrait-il baisser ?\n14 candidats à la présidentielle se sont prononcés.\nNettement pour : 5, dont Retailleau, Lisnard et Bertrand.\nNettement contre : 5, dont Arthaud, Labib et Asselineau.\nTu te ranges avec qui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #fonctionnaires #servicepublic"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
