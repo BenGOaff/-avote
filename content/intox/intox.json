@@ -1,7 +1,27 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-22T15:04:59.027Z",
+  "updatedAt": "2026-12-22T23:15:47.927Z",
   "items": [
+    {
+      "id": "les-candidats-a-la-presidentielle-obtiendraient-une-subventi-f82438",
+      "claim": "Les candidats à la présidentielle obtiendraient une subvention d'un million d'euros dès qu'ils recueillent leurs 500 parrainages.",
+      "verdict": "faux",
+      "truth": "Selon le titre de l'extrait, Cyril Hanouna mélange tout ; l'extrait ne précise pas le montant ni les conditions réelles du financement des candidats.",
+      "spreaders": [
+        "Cyril Hanouna"
+      ],
+      "topic": "democratie",
+      "firstSeen": "2026-12-22",
+      "debunks": [
+        {
+          "publisher": "Fake Off (20 Minutes)",
+          "url": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout?amp%3Bat_campaign=149",
+          "title": "Présidentielle 2027 : Un million d’euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
+          "date": "2026-12-22",
+          "quote": "Hanouna mélange tout"
+        }
+      ]
+    },
     {
       "id": "une-video-montrerait-raphael-glucksmann-annoncant-son-futur-401479",
       "claim": "Une vidéo montrerait Raphaël Glucksmann annonçant son futur gouvernement, avec Sébastien Lecornu et Gérald Darmanin parmi ses ministres, en cas de victoire à la présidentielle 2027.",
