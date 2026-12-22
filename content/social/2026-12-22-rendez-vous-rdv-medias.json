@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-22-rendez-vous-rdv-medias",
+  "at": "2026-12-22T21:41:16.191Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "QUI PAIE TON JOURNAL ?",
+    "title": "Bolloré, Arnault, Saadé, Niel, Drahi, Kretinsky : qui possède le média que tu écoutes ?",
+    "line": "Chaînes, radios, journaux : le propriétaire final de chaque média, et les rappels à l'ordre de l'Arcom.",
+    "cta": "Vois qui possède quoi"
+  },
+  "text": {
+    "x": "Bolloré, Arnault, Saadé, Niel, Drahi, Kretinsky ou l'État : derrière chaque chaîne, radio ou journal de la campagne, il y a un propriétaire. Tu connais le tien ?",
+    "linkedin": "Bolloré, Arnault, Saadé, Niel, Drahi, Kretinsky, ou l'État : derrière les grands médias qui parlent de la campagne présidentielle, on retrouve ces propriétaires.\n\nNous avons rassemblé, pour chaque chaîne, radio et journal, le propriétaire final. C'est le nom qui se trouve au bout de la chaîne de participations, pas seulement celui de la société qui édite le titre.\n\nChaque fiche indique aussi les rappels à l'ordre de l'Arcom, le régulateur de l'audiovisuel.\n\nLa page permet de répondre vite à une question simple : à qui appartient le média dans lequel j'écoute ou je lis la campagne ?\n\nEst-ce que le nom du propriétaire change ta façon de lire un média ?\n\n#presidentielle2027",
+    "facebook": "Quand tu allumes la radio le matin ou que tu mets une chaîne d'info, sais-tu à qui elle appartient ? Bolloré, Arnault, Saadé, Niel, Drahi, Kretinsky ou l'État : on a listé le propriétaire final de chaque média de la campagne, avec les rappels à l'ordre de l'Arcom. Y en a-t-il un qui t'a surpris ? Le test est sur çavote.fr",
+    "instagram": "Bolloré, Arnault, Saadé, Niel : à qui appartient ton média ?\nChaînes, radios, journaux qui parlent de la campagne.\nPour chacun, le propriétaire final.\nAvec Drahi, Kretinsky, ou l'État dans la liste.\nEt les rappels à l'ordre de l'Arcom.\nTu vas peut-être regarder ta radio du matin autrement.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #propriétairesdemédias #Arcom"
+  },
+  "target": "/medias",
+  "targetLabel": "Voir qui possède quoi"
+}
