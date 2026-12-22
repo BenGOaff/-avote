@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-21T16:56:23.677Z",
+  "updatedAt": "2026-12-22T15:04:59.027Z",
   "items": [
+    {
+      "id": "une-video-montrerait-raphael-glucksmann-annoncant-son-futur-401479",
+      "claim": "Une vidéo montrerait Raphaël Glucksmann annonçant son futur gouvernement, avec Sébastien Lecornu et Gérald Darmanin parmi ses ministres, en cas de victoire à la présidentielle 2027.",
+      "verdict": "ia",
+      "truth": "La vidéo est une création faite par intelligence artificielle, qui prête au candidat des intentions sur son futur gouvernement qu'il n'a pas formulées.",
+      "spreaders": [],
+      "topic": "democratie",
+      "firstSeen": "2026-12-22",
+      "debunks": [
+        {
+          "publisher": "Fake Off (20 Minutes)",
+          "url": "https://www.20minutes.fr/politique/4271642-20261222-presidentielle-2027-lecornu-darmanin-faux-gouvernement-grossier-glucksmann-circule-x?amp%3Bat_campaign=149",
+          "title": "Présidentielle 2027 : Avec Lecornu et Darmanin… Un faux gouvernement grossier de Glucksmann circule sur X",
+          "date": "2026-12-22",
+          "quote": "Une vidéo faite par intelligence artificielle prête au candidat Place publique-PS des intentions sur son futur gouvernement en cas de victoire à la présidentielle."
+        }
+      ]
+    },
     {
       "id": "les-autoroutes-auraient-ete-privatisees-dans-leur-ensemble-l-3bd14d",
       "claim": "Les autoroutes auraient été privatisées dans leur ensemble, le réseau appartenant désormais à des intérêts privés.",
