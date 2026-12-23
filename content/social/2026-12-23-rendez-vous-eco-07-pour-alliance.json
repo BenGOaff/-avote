@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-rendez-vous-eco-07-pour-alliance",
+  "at": "2026-12-23T21:34:22.418Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Roussel et Le Pen veulent la même chose sur ta facture d'énergie",
+    "line": "Tous deux veulent la TVA à 5,5 % sur l'énergie. Un seul candidat est nettement contre.",
+    "duo": [
+      "fabien-roussel",
+      "marine-le-pen"
+    ],
+    "cta": "Vois qui propose quoi"
+  },
+  "text": {
+    "x": "Fabien Roussel et Marine Le Pen veulent tous les deux ramener la TVA sur l'énergie à 5,5 %. Sur 14 candidats, 8 sont pour une baisse des taxes, 1 seul contre. Tu devines qui ?",
+    "linkedin": "Fabien Roussel et Marine Le Pen, que tout oppose, proposent la même mesure : une TVA à 5,5 % sur l'énergie.\n\nCôté Roussel (PCF), les taxes qui constituent aujourd'hui le tiers des factures énergétiques seront réduites, et la TVA sur les consommations fixée à 5,5 %.\n\nCôté Marine Le Pen (RN), le programme prévoit de baisser la TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité, présentés comme des biens de première nécessité.\n\nSur 14 candidats qui ont pris position sur la baisse des taxes sur l'électricité, le gaz et les carburants, 8 sont nettement pour et 1 nettement contre.\n\nUne mesure aussi partagée change-t-elle ta façon de regarder les programmes ?\n\n#presidentielle2027",
+    "facebook": "Fabien Roussel et Marine Le Pen proposent la même chose : ramener la TVA sur l'énergie à 5,5 %. Sur 14 candidats qui ont pris position sur la baisse des taxes sur l'électricité, le gaz et les carburants, 8 sont nettement pour, 1 nettement contre. Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Roussel et Le Pen d'accord sur ta facture d'énergie\nTous deux veulent la TVA à 5,5 % sur l'énergie.\nPour Marine Le Pen : « Baisser la TVA de 20% à 5.5% sur les produits énergétiques »\nPour Fabien Roussel : « la TVA sur les consommations sera fixée à 5,5 % »\nSur 14 candidats qui ont pris position, 8 sont nettement pour, 1 nettement contre.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #taxesenergie #pouvoirdachat"
+  },
+  "target": "/programmes/pouvoir-d-achat-et-impots/taxes-sur-l-energie",
+  "targetLabel": "Voir qui propose quoi"
+}
