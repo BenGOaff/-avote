@@ -1,7 +1,27 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-22T23:15:47.927Z",
+  "updatedAt": "2026-12-23T14:57:59.594Z",
   "items": [
+    {
+      "id": "un-salarie-malade-gagnerait-plus-d-argent-que-s-il-travailla-388fa8",
+      "claim": "Un salarié malade gagnerait plus d'argent que s'il travaillait",
+      "verdict": "faux",
+      "truth": "En réalité, c'est presque toujours l'inverse : un salarié malade perçoit en général moins que s'il travaillait.",
+      "spreaders": [
+        "Jean-Pierre Farandou"
+      ],
+      "topic": "travail",
+      "firstSeen": "2026-12-23",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/un-salarie-en-arret-maladie-gagne-t-il-plus-que-sil-travaillait-comme-laffirme-jean-pierre-farandou/",
+          "title": "Un salarié malade gagne-t-il plus que s’il travaillait, comme l’affirme Jean-Pierre Farandou ?",
+          "date": "2026-12-23",
+          "quote": "En réalité, c'est presque toujours l'inverse."
+        }
+      ]
+    },
     {
       "id": "les-candidats-a-la-presidentielle-obtiendraient-une-subventi-f82438",
       "claim": "Les candidats à la présidentielle obtiendraient une subvention d'un million d'euros dès qu'ils recueillent leurs 500 parrainages.",
