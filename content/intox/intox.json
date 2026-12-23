@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-23T14:57:59.594Z",
+  "updatedAt": "2026-12-23T23:11:34.194Z",
   "items": [
+    {
+      "id": "la-justice-aurait-bloque-le-site-mafrance-app-pour-avoir-car-faadb0",
+      "claim": "La justice aurait bloqué le site mafrance.app pour avoir cartographié l'immigration et l'insécurité.",
+      "verdict": "trompeur",
+      "truth": "Le tribunal judiciaire de Paris a ordonné le blocage de mafrance.app le 9 décembre, mais non pour ce recensement : la décision vise sa présentation, jugée pouvant constituer une provocation à la haine raciale.",
+      "spreaders": [],
+      "topic": "immigration",
+      "firstSeen": "2026-12-23",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/la-justice-a-t-elle-bloque-un-site-pour-avoir-cartographie-limmigration/",
+          "title": "La justice a-t-elle bloqué un site pour avoir cartographié l’immigration ?",
+          "date": "2026-12-23",
+          "quote": "Le juge n'a pas sanctionné ce recensement, contrairement à ce qu'affirment ou laissent penser certains internautes, mais bien sa présentation pouvant constituer une provocation à la haine raciale."
+        }
+      ]
+    },
     {
       "id": "un-salarie-malade-gagnerait-plus-d-argent-que-s-il-travailla-388fa8",
       "claim": "Un salarié malade gagnerait plus d'argent que s'il travaillait",
@@ -57,6 +75,13 @@
           "title": "Présidentielle 2027 : Avec Lecornu et Darmanin… Un faux gouvernement grossier de Glucksmann circule sur X",
           "date": "2026-12-22",
           "quote": "Une vidéo faite par intelligence artificielle prête au candidat Place publique-PS des intentions sur son futur gouvernement en cas de victoire à la présidentielle."
+        },
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/attention-a-cette-video-modifiee-montrant-raphael-glucksmann-presenter-son-gouvernement-sil-etait-elu/",
+          "title": "Attention à cette vidéo modifiée montrant Raphaël Glucksmann présenter son gouvernement s’il est élu",
+          "date": "2026-12-23",
+          "quote": "Il s'agit, en réalité, d'un deepfake."
         }
       ]
     },
