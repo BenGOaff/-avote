@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-24T14:54:56.274Z",
+  "updatedAt": "2026-12-24T23:02:38.750Z",
   "items": [
+    {
+      "id": "des-menaces-peseraient-sur-noel-en-france-selon-des-videos-r-cafd01",
+      "claim": "Des menaces pèseraient sur Noël en France, selon des vidéos racistes diffusées massivement sur les réseaux.",
+      "verdict": "manipule",
+      "truth": "Ces vidéos évoquent de prétendues menaces sur Noël ; selon des chercheurs spécialisés, elles font partie d'une campagne d'influence à l'œuvre depuis 2024.",
+      "spreaders": [],
+      "topic": "autre",
+      "firstSeen": "2026-12-24",
+      "debunks": [
+        {
+          "publisher": "CheckNews (Libération)",
+          "url": "https://www.liberation.fr/checknews/derriere-ces-videos-racistes-sur-de-pretendues-menaces-sur-noel-vues-des-millions-de-fois-un-vaste-reseau-de-desinformation-20261224_3BZLWMNHJFAEHDU5NB2F7SY44U/",
+          "title": "Derrière ces vidéos racistes sur de prétendues menaces sur Noël, vues des millions de fois, un vaste réseau de désinformation",
+          "date": "2026-12-24",
+          "quote": "vidéos racistes sur de prétendues menaces sur Noël, vues des millions de fois"
+        }
+      ]
+    },
     {
       "id": "la-justice-aurait-bloque-le-site-mafrance-app-pour-avoir-car-faadb0",
       "claim": "La justice aurait bloqué le site mafrance.app pour avoir cartographié l'immigration et l'insécurité.",
