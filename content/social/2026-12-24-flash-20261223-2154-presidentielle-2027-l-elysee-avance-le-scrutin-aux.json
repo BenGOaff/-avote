@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-24-flash-20261223-2154-presidentielle-2027-l-elysee-avance-le-scrutin-aux",
+  "at": "2026-12-24T23:14:33.005Z",
+  "kind": "flash",
+  "card": {
+    "kicker": "LE CALENDRIER BOUGE",
+    "title": "Présidentielle 2027 : le scrutin avancé aux 11 et 25 avril, au lieu des 18 avril et 2 mai",
+    "line": "L'Élysée a avancé les deux tours d'une semaine. Les dates de la présidentielle changent.",
+    "cta": "Lis la brève sur ça vote"
+  },
+  "text": {
+    "x": "La présidentielle 2027 passe aux 11 et 25 avril, au lieu des 18 avril et 2 mai. L'Élysée avance le scrutin d'une semaine. Tu avais déjà noté les anciennes dates ?",
+    "linkedin": "Présidentielle 2027 : l'Élysée avance le scrutin aux 11 et 25 avril\n\nLe premier tour était prévu le 18 avril, il aura lieu le 11. Le second tour, annoncé pour le 2 mai, est avancé au 25 avril.\n\nL'écart est d'une semaine pour chacun des deux tours. Pour les équipes de campagne comme pour les électeurs, le calendrier à retenir change.\n\nLa brève, issue de franceinfo, est disponible sur Ça vote ?.\n\nCe nouveau calendrier change-t-il quelque chose à ta façon de suivre la campagne ?\n\n#presidentielle2027",
+    "facebook": "Du nouveau sur le calendrier de la présidentielle 2027 : l'Élysée avance le scrutin. Le premier tour aura lieu le 11 avril au lieu du 18, et le second le 25 avril au lieu du 2 mai. Une semaine de moins avant le vote. Tu avais déjà prévu quelque chose à ces dates ? Le test est sur çavote.fr",
+    "instagram": "Présidentielle 2027 : l'Élysée avance le scrutin d'une semaine\nPremier tour : le 11 avril, et non plus le 18.\nSecond tour : le 25 avril, et non plus le 2 mai.\nSi tu avais noté les anciennes dates dans ton agenda, il faut les corriger.\nLa brève complète est sur le site.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #datesduscrutin"
+  },
+  "target": "/radar#20261223-2154-presidentielle-2027-l-elysee-avance-le-scrutin-aux",
+  "targetLabel": "Lire la brève",
+  "source": {
+    "publisher": "franceinfo (présidentielle)",
+    "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+    "title": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
+    "quote": "",
+    "who": ""
+  }
+}
