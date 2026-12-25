@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-25-flash-20261224-1341-presidentielle-emmanuel-macron-avance-d-une-semain",
+  "at": "2026-12-25T14:16:44.410Z",
+  "kind": "flash",
+  "card": {
+    "kicker": "LE CALENDRIER BOUGE",
+    "title": "Macron avance d'une semaine la date de la présidentielle, faute d'accord entre partis",
+    "line": "Les forces politiques ne se sont pas entendues sur les dates du scrutin. Emmanuel Macron a tranché.",
+    "cta": "Lis la brève"
+  },
+  "text": {
+    "x": "Emmanuel Macron avance d'une semaine les dates de la présidentielle. Les forces politiques ne s'accordaient pas sur le calendrier. Une semaine de moins pour se décider.",
+    "linkedin": "Emmanuel Macron avance d'une semaine les dates de la présidentielle.\nLe calendrier du scrutin ne faisait pas consensus.\n\nSelon franceinfo, les forces politiques ne sont pas parvenues à s'entendre sur les dates. Le président a avancé le scrutin d'une semaine.\n\nUne élection se joue aussi sur son calendrier : le moment du vote fixe le temps dont disposent les candidats pour se faire entendre, et celui dont disposent les électeurs pour comparer leurs propositions.\n\nUne semaine de plus ou de moins change-t-elle vraiment quelque chose à une campagne ? Dis-nous ce que tu en penses.\n\n#presidentielle2027",
+    "facebook": "Emmanuel Macron avance d'une semaine les dates de la présidentielle, faute d'accord entre les forces politiques sur le calendrier. Une semaine de moins avant le vote, c'est un détail ou ça change la campagne selon toi ? Le test est sur çavote.fr",
+    "instagram": "Macron avance la présidentielle d'une semaine\nLes forces politiques n'ont pas trouvé de consensus sur les dates du scrutin.\nEmmanuel Macron a donc décidé d'avancer le calendrier.\nUne semaine de moins avant le vote.\nLa brève est sur le site.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #calendrierelectoral"
+  },
+  "target": "/radar#20261224-1341-presidentielle-emmanuel-macron-avance-d-une-semain",
+  "targetLabel": "Lire la brève",
+  "source": {
+    "publisher": "franceinfo",
+    "url": "https://www.franceinfo.fr/elections/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8342813.html",
+    "title": "ÉDITO. Dates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?",
+    "quote": "",
+    "who": ""
+  }
+}
