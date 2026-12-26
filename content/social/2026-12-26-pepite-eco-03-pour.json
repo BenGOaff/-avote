@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-26-pepite-eco-03-pour",
+  "at": "2026-12-26T13:42:24.106Z",
+  "kind": "pepite",
+  "card": {
+    "kicker": "SEUL CONTRE 5",
+    "title": "Dette : Jean-François Legendre est le seul à dire oui, 5 candidats disent non",
+    "line": "Réduire la dette avant toute nouvelle dépense : 16 candidats se sont prononcés sur la question.",
+    "actor": "jean-francois-legendre",
+    "quote": "Un redressement responsable, basé sur la justice s'impose : voter des budgets à l'équilibre en maîtrisant les dépenses, rationaliser les subventions",
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Réduire la dette avant toute nouvelle dépense ? Jean-François Legendre est le seul candidat à dire nettement oui. Face à lui, 5 disent nettement non. Tu te ranges avec qui ?",
+    "linkedin": "Réduire la dette publique avant toute nouvelle dépense : sur cette idée, un seul candidat dit nettement oui, Jean-François Legendre. 5 disent nettement non.\n\n16 candidats se sont prononcés sur cette affirmation du test de Ça vote ?.\n\nLe mouvement de Jean-François Legendre, À nous maintenant, écrit sur son site officiel : « Un redressement responsable, basé sur la justice s'impose : voter des budgets à l'équilibre en maîtrisant les dépenses, rationaliser les subventions, et lutter fermement contre la spéculation et l'optimisation fiscale pour préserver les générations futures. »\n\nLa dette passe-t-elle avant toute nouvelle dépense publique, selon toi ?\n\n#presidentielle2027",
+    "facebook": "Réduire la dette avant toute nouvelle dépense publique : Jean-François Legendre est le seul des 16 candidats à répondre nettement oui, alors que 5 répondent nettement non. Tu te ranges plutôt avec lui ou avec les 5 autres ? Le test est sur çavote.fr",
+    "instagram": "Dette publique : un seul candidat dit nettement oui, 5 disent nettement non.\nL'idée : réduire la dette avant toute nouvelle dépense.\nLe oui, c'est Jean-François Legendre.\nSon texte : « Un redressement responsable, basé sur la justice s'impose : voter des budgets à l'équilibre en maîtrisant les dépenses, rationaliser les subventions, et lutter fermement contre la spéculation et l'optimisation fiscale pour préserver les générations futures. »\nEt toi, la dette passe avant ou pas ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #dettepublique #budget"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test",
+  "source": {
+    "publisher": "À nous maintenant (site officiel du mouvement)",
+    "url": "https://www.anousmaintenant.fr/",
+    "title": "À nous maintenant – Notre projet : 2) Sortir de l'engrenage de la dette",
+    "quote": "Un redressement responsable, basé sur la justice s'impose : voter des budgets à l'équilibre en maîtrisant les dépenses, rationaliser les subventions, et lutter fermement contre la spéculation et l'optimisation fiscale pour préserver les générations futures.",
+    "who": "Jean-François Legendre"
+  }
+}
