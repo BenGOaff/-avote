@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-27-rendez-vous-edu-05-pour-alliance",
+  "at": "2026-12-27T20:59:56.468Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Mélenchon et Lisnard veulent supprimer Parcoursup. Oui, les deux.",
+    "line": "5 candidats sont nettement pour la suppression, 1 nettement contre. 10 ont pris position.",
+    "duo": [
+      "jean-luc-melenchon",
+      "david-lisnard"
+    ],
+    "cta": "Vois qui propose quoi"
+  },
+  "text": {
+    "x": "Jean-Luc Mélenchon et David Lisnard d'accord sur un point : supprimer Parcoursup. Cinq candidats sur les dix qui se sont prononcés sont pour. Tu les aurais mis ensemble ?",
+    "linkedin": "Jean-Luc Mélenchon (La France insoumise) et David Lisnard (Divers droite) veulent tous deux supprimer Parcoursup. On ne les attend pas du même côté.\n\nChez Jean-Luc Mélenchon : « Démanteler Parcoursup et garantir l’accès sans sélection à la formation de son choix ».\n\nChez David Lisnard : « Nous voulons doubler le nombre d’étudiants en médecine d’ici 2030, supprimer Parcoursup, simplifier la LAS/PASS ».\n\nSur dix candidats qui ont pris position sur la suppression de la plateforme, cinq sont nettement pour et un nettement contre.\n\nSupprimer Parcoursup : qu'est-ce qui devrait le remplacer selon toi ?\n\n#presidentielle2027",
+    "facebook": "Jean-Luc Mélenchon et David Lisnard, deux candidats qu'on n'attend pas ensemble, veulent tous les deux supprimer Parcoursup. Au total, cinq candidats sont nettement pour, un seul nettement contre. Toi, tu supprimerais la plateforme ou tu la garderais ? Le test est sur çavote.fr",
+    "instagram": "Mélenchon et Lisnard veulent tous les deux supprimer Parcoursup\n\nLui : « Démanteler Parcoursup et garantir l’accès sans sélection à la formation de son choix ».\nLui : « supprimer Parcoursup », avec le double d'étudiants en médecine d'ici 2030.\nSur dix candidats qui ont pris position, cinq sont nettement pour, un nettement contre.\nQui sont les trois autres pour ? Et qui défend la plateforme ?\n\nLe test est en lien dans la bio.\n\n#presidentielle2027 #parcoursup"
+  },
+  "target": "/programmes/ecole-et-jeunesse/parcoursup",
+  "targetLabel": "Voir qui propose quoi"
+}
