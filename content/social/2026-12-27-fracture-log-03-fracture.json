@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-27-fracture-log-03-fracture",
+  "at": "2026-12-27T13:57:31.645Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "PASSOIRES THERMIQUES",
+    "title": "Interdire de louer les logements mal isolés : Attal et Mélenchon pour, Le Pen et Retailleau contre",
+    "line": "Quatre candidats veulent maintenir l'interdiction progressive de location, quatre veulent l'arrêter.",
+    "yes": [
+      "gabriel-attal",
+      "jean-luc-melenchon",
+      "delphine-batho",
+      "selma-labib"
+    ],
+    "no": [
+      "bruno-retailleau",
+      "david-lisnard",
+      "marine-le-pen",
+      "nicolas-dupont-aignan"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Louer un logement mal isolé : Attal et Mélenchon veulent maintenir l'interdiction progressive, Le Pen et Retailleau sont contre. Tu te ranges avec qui ?",
+    "linkedin": "Interdire la location des logements les plus mal isolés : Attal et Mélenchon veulent la maintenir, Le Pen et Retailleau veulent l'arrêter.\n\nSur cette question, neuf candidats à la présidentielle 2027 se sont prononcés. L'affirmation soumise : « L'interdiction progressive de louer les logements les plus mal isolés devrait être maintenue. »\n\nQuatre sont nettement pour : Gabriel Attal, Jean-Luc Mélenchon, Delphine Batho et Selma Labib.\n\nQuatre sont nettement contre : Bruno Retailleau, David Lisnard, Marine Le Pen et Nicolas Dupont-Aignan.\n\nLe clivage ne suit pas les camps habituels : des candidats qu'on n'attend pas ensemble se retrouvent du même côté.\n\nTu maintiens l'interdiction ou tu la lèves ?\n\n#presidentielle2027",
+    "facebook": "Interdire progressivement de louer les logements les plus mal isolés : faut-il maintenir la règle ? Gabriel Attal et Jean-Luc Mélenchon disent oui. Marine Le Pen et Bruno Retailleau disent non. Et toi, tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Logement mal isolé : Attal et Mélenchon d'un côté, Le Pen et Retailleau de l'autre\nL'interdiction progressive de louer les logements les plus mal isolés.\nÀ maintenir ? Quatre candidats disent oui, quatre disent non.\nAvec Attal et Mélenchon, il y a aussi Delphine Batho et Selma Labib.\nAvec Le Pen et Retailleau, David Lisnard et Nicolas Dupont-Aignan.\nEt toi, tu es dans quel camp ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #logement #passoiresthermiques"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
