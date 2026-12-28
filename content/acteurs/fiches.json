@@ -182,10 +182,10 @@
     "model": "claude-sonnet-5-5"
   },
   "juan-branco": {
-    "analysis": "Les positions documentées portent surtout sur les institutions et l'économie. Côté démocratie : référendum d'initiative citoyenne, mandats révocables, abrogation du 49.3, constituante, suppression des régions. Côté économie et santé : nationalisations, rétablissement de l'ISF, baisse des droits de succession pour la plupart des foyers, abolition des mutuelles au profit d'une Sécurité sociale unique. Sur l'Europe, une citation évoque la préparation d'une sortie de l'Union, et le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine. Sur l'immigration, la justice, l'école, le logement, les transports et les libertés, peu de positions sont documentées dans cette base, et plusieurs thèmes restent donc largement vides.",
-    "remark": "Le programme veut à la fois baisser les prélèvements et nationaliser l'électricité, l'eau, la santé et les autoroutes : le financement global reste à lire de près.",
-    "basedOn": "live-202611020943",
-    "generatedAt": "2026-11-02T09:43:56.949Z",
+    "analysis": "Les positions documentées sont presque toutes tirées du programme 2027, avec deux déclarations sur l'Europe. Sur les institutions, il se dit favorable au référendum par pétition, au mandat révocable et à l'abrogation du 49.3. Il propose aussi une constituante, la suppression des régions et la transformation des médias en SCOP. Sur l'économie et la santé, il défend nationalisations, ISF rétabli, fin des mutuelles et prix planchers agricoles, mais aussi la dégressivité des allocations chômage. Sur l'Europe, il évoque une préparation à la sortie de l'Union ; il est opposé à la livraison d'armes à l'Ukraine. Sur la plupart des thèmes, des positions manquent : l'éventail reste partiel.",
+    "remark": "Le programme veut baisser les cotisations par une TVA sociale et supprimer les mutuelles : le financement de l'ensemble reste à lire de près.",
+    "basedOn": "live-202612281003",
+    "generatedAt": "2026-12-28T10:03:38.481Z",
     "model": "claude-sonnet-5-5"
   },
   "emmanuel-dubuisson": {
@@ -200,6 +200,13 @@
     "remark": "Les pièces sont détaillées sur l'abattage et la chasse. Sur les loyers, les retraites et les impôts, on n'a rien trouvé.",
     "basedOn": "live-202611020943",
     "generatedAt": "2026-11-02T09:44:06.048Z",
+    "model": "claude-sonnet-5-5"
+  },
+  "raphael-glucksman": {
+    "analysis": "Sur les retraites, les positions documentées vont vers l'abrogation de la réforme de 2023 : la citation retenue dit « On ne pourra pas faire 60 ans, ce sera 62 ans ». Sur l'assurance chômage, le parti est tout à fait opposé à un durcissement et parle d'abroger la réforme. Côté fiscalité, une contribution exceptionnelle sur les patrimoines de plus de 100 millions d'euros est citée, pour l'investissement climatique. On trouve aussi la conditionnalité des aides aux écoles privées, l'interdiction des réseaux sociaux avant 15 ans, des sanctions renforcées pour l'égalité salariale et les récépissés de contrôle d'identité. Sur la plupart des autres thèmes, dont la santé, l'immigration, le logement, l'Europe et les institutions, on n'a pas trouvé de position explicite.",
+    "remark": "Huit positions codées pour quatorze thèmes sans couverture suffisante : le programme reste en grande partie à lire.",
+    "basedOn": "live-202612281003",
+    "generatedAt": "2026-12-28T10:03:41.810Z",
     "model": "claude-sonnet-5-5"
   }
 }
