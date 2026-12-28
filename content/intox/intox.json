@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-27T22:25:53.590Z",
+  "updatedAt": "2026-12-28T17:55:13.829Z",
   "items": [
+    {
+      "id": "la-menace-terroriste-aurait-contraint-la-france-et-l-allemag-32c0d2",
+      "claim": "La menace terroriste aurait contraint la France et l'Allemagne à annuler les festivités du Nouvel An",
+      "verdict": "faux",
+      "truth": "Un contenu viral affirmant que la menace terroriste a obligé plusieurs États, dont la France, à annuler les festivités du 31 décembre est une affabulation.",
+      "spreaders": [],
+      "topic": "securite",
+      "firstSeen": "2026-12-28",
+      "debunks": [
+        {
+          "publisher": "Fake Off (20 Minutes)",
+          "url": "https://www.20minutes.fr/societe/4271492-20261228-celebrations-nouvel-an-annulees-france-allemagne-faux?amp%3Bat_campaign=149",
+          "title": "Les célébrations du Nouvel An annulées en France et en Allemagne ? C’est faux",
+          "date": "2026-12-28",
+          "quote": "C’est une affabulation"
+        }
+      ]
+    },
     {
       "id": "des-menaces-peseraient-sur-noel-en-france-selon-des-videos-r-cafd01",
       "claim": "Des menaces pèseraient sur Noël en France, selon des vidéos racistes diffusées massivement sur les réseaux.",
@@ -75,6 +93,13 @@
           "title": "Présidentielle 2027 : Un million d’euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
           "date": "2026-12-22",
           "quote": "Hanouna mélange tout"
+        },
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/non-lobtention-des-500-parrainages-par-un-candidat-a-la-presidentielle-ne-lui-permet-pas-de-recevoir-un-million-deuros/",
+          "title": "Non, l’obtention des 500 parrainages par un candidat à la présidentielle ne lui permet pas de recevoir un million d’euros",
+          "date": "2026-12-28",
+          "quote": "Mais cette allégation est fausse : le financement des campagnes électorales est encadré par la loi et ne permet pas à un parti ou un candidat de s’enrichir."
         }
       ]
     },
