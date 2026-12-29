@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-29T01:58:44.845Z",
+  "updatedAt": "2026-12-29T15:50:52.095Z",
   "items": [
+    {
+      "id": "une-image-prouverait-qu-emmanuel-macron-adolescent-etait-ave-021420",
+      "claim": "Une image prouverait qu'Emmanuel Macron, adolescent, était avec Jeffrey Epstein et Bill Clinton à Cannes en 1993.",
+      "verdict": "manipule",
+      "truth": "Le cliché diffusé n'est pas authentique, et rien n'atteste de la scène qu'il prétend montrer.",
+      "spreaders": [],
+      "topic": "democratie",
+      "firstSeen": "2026-12-29",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/non-cette-image-ne-prouve-pas-quemmanuel-macron-etait-avec-jeffrey-epstein-et-bill-clinton-a-cannes-en-1993/",
+          "title": "Non, cette image ne prouve pas qu’Emmanuel Macron était avec Jeffrey Epstein et Bill Clinton à Cannes en 1993",
+          "date": "2026-12-29",
+          "quote": "Le cliché diffusé n’est pas authentique, et rien n’atteste de la scène qu’elle prétend montrer."
+        }
+      ]
+    },
     {
       "id": "la-menace-terroriste-aurait-contraint-la-france-et-l-allemag-32c0d2",
       "claim": "La menace terroriste aurait contraint la France et l'Allemagne à annuler les festivités du Nouvel An",
