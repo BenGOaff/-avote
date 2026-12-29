@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-29-rendez-vous-sec-01-pour-alliance",
+  "at": "2026-12-29T22:25:03.150Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Roussel et Le Pen veulent plus de policiers. Chacun avec son chiffre.",
+    "line": "60 000 agents d'un côté, 7000 postes de policiers et gendarmes de l'autre.",
+    "duo": [
+      "fabien-roussel",
+      "marine-le-pen"
+    ],
+    "cta": "Vois qui propose quoi"
+  },
+  "text": {
+    "x": "Fabien Roussel et Marine Le Pen d'accord sur la police : plus d'effectifs. L'un parle de 60 000 agents, l'autre de 7000 postes. Tu les attendais du même côté ?",
+    "linkedin": "Fabien Roussel et Marine Le Pen veulent tous les deux plus de policiers et de gendarmes.\nOn ne les attend pas du même côté, et pourtant ils se rejoignent sur cette mesure.\n\nFabien Roussel, sur franceinfo : « Il est possible et même indispensable d'embaucher 60 000 agents de police, enquêteurs, douaniers pour mener ce combat sans merci ».\n\nMarine Le Pen, sur son site de campagne, chiffre un financement de 1,5 milliard d'euros par an pour créer 7000 postes de policiers et gendarmes.\n\nSur 14 candidats qui ont pris position, 6 sont nettement pour augmenter les effectifs, 2 nettement contre.\n\nAugmenter les effectifs de police et de gendarmerie : tu en fais une priorité, ou pas ?\n\n#presidentielle2027",
+    "facebook": "Fabien Roussel veut embaucher 60 000 agents de police, enquêteurs et douaniers. Marine Le Pen prévoit 7000 postes de policiers et gendarmes. Deux camps qu'on n'attend pas ensemble, d'accord sur un point. Plus de policiers, tu signes ou pas ? Le test est sur çavote.fr",
+    "instagram": "Roussel et Le Pen d'accord sur les effectifs de police\nFabien Roussel veut embaucher 60 000 agents de police, enquêteurs, douaniers.\nMarine Le Pen parle de 7000 postes de policiers et gendarmes, avec 1,5 milliard d'euros par an.\nSur 14 candidats qui ont pris position, 6 sont nettement pour, 2 nettement contre.\nQui d'autre est dans le camp du oui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #policeetgendarmerie #securite"
+  },
+  "target": "/programmes/securite-et-justice/effectifs-de-police-et-de-gendarmerie",
+  "targetLabel": "Voir qui propose quoi"
+}
