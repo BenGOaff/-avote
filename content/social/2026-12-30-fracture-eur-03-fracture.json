@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-30-fracture-eur-03-fracture",
+  "at": "2026-12-30T14:42:32.007Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "ARMÉE : QUI PAIE ?",
+    "title": "Défense : Le Pen et Philippe disent oui, Roussel et Arthaud disent non",
+    "line": "Le budget de l'armée doit-il continuer à grimper ? 12 candidats pour, 4 contre.",
+    "yes": [
+      "edouard-philippe",
+      "gabriel-attal",
+      "bruno-retailleau",
+      "david-lisnard",
+      "marine-le-pen",
+      "eric-zemmour",
+      "florian-philippot",
+      "delphine-batho",
+      "olivier-becht",
+      "xavier-bertrand",
+      "bernard-cazeneuve",
+      "francois-asselineau"
+    ],
+    "no": [
+      "fabien-roussel",
+      "nathalie-arthaud",
+      "anasse-kazib",
+      "selma-labib"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Budget de l'armée : Philippe, Attal, Le Pen et Zemmour veulent qu'il continue d'augmenter. Roussel et Arthaud, non. Tu te ranges avec qui ?",
+    "linkedin": "Budget de la défense : Édouard Philippe, Marine Le Pen et Bruno Retailleau veulent qu'il continue d'augmenter. Fabien Roussel et Nathalie Arthaud s'y opposent.\n\nSur 18 candidats à la présidentielle qui se sont prononcés sur l'affirmation « Le budget de la défense devrait continuer à augmenter », 12 sont nettement pour et 4 nettement contre.\n\nParmi les partisans de la hausse, on trouve Gabriel Attal, David Lisnard, Éric Zemmour, Xavier Bertrand et Bernard Cazeneuve. Du côté des opposants : Anasse Kazib et Selma Labib, avec Fabien Roussel et Nathalie Arthaud.\n\nLa ligne de partage ne suit pas toujours les familles politiques habituelles : Marine Le Pen et Édouard Philippe se retrouvent du même côté.\n\nSur ce sujet, où placerais-tu le curseur ?\n\n#presidentielle2027 #budgetdefense",
+    "facebook": "Le budget de l'armée doit-il continuer à augmenter ? Édouard Philippe, Marine Le Pen, Éric Zemmour et Gabriel Attal disent oui. Fabien Roussel et Nathalie Arthaud disent non. Au total, 12 candidats sont pour et 4 contre. Et toi, tu es plutôt dans quel camp ? Le test est sur çavote.fr",
+    "instagram": "Le Pen et Philippe d'accord sur le budget de l'armée\nÉdouard Philippe, Gabriel Attal, Marine Le Pen, Éric Zemmour : tous pour qu'il continue d'augmenter.\nEn face, Fabien Roussel et Nathalie Arthaud disent non.\n12 candidats pour, 4 contre, sur 18 qui se sont prononcés.\nEt les deux autres ? Et les noms qui manquent ici ?\nTu te ranges avec qui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #budgetdefense #armee"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
