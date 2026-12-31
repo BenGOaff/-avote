@@ -1,7 +1,25 @@
 {
   "_note": "Intox démontées par des cellules de fact-checking reconnues. Chaque affirmation listée ici est FAUSSE ou trompeuse ; elle est citée pour être réfutée. Fichier écrit par scripts/intox.ts.",
-  "updatedAt": "2026-12-30T23:43:52.105Z",
+  "updatedAt": "2026-12-31T15:25:23.497Z",
   "items": [
+    {
+      "id": "l-allocation-journaliere-des-demandeurs-d-asile-serait-multi-52e881",
+      "claim": "L'allocation journalière des demandeurs d'asile serait multipliée par huit au 1er janvier 2027, le gouvernement l'ayant acté par décret",
+      "verdict": "faux",
+      "truth": "Aucune augmentation de l'allocation journalière des demandeurs d'asile n'a été annoncée par l'exécutif.",
+      "spreaders": [],
+      "topic": "immigration",
+      "firstSeen": "2026-12-31",
+      "debunks": [
+        {
+          "publisher": "Les Surligneurs",
+          "url": "https://lessurligneurs.eu/lallocation-journaliere-des-demandeurs-dasile-va-t-elle-etre-multipliee-par-huit-au-1er-janvier-2027/",
+          "title": "L’allocation journalière des demandeurs d’asile va-t-elle être multipliée par huit au 1er janvier 2027 ?",
+          "date": "2026-12-31",
+          "quote": "Mais cette allégation est fausse : aucune augmentation n'a été annoncée par l'exécutif."
+        }
+      ]
+    },
     {
       "id": "une-image-prouverait-qu-emmanuel-macron-adolescent-etait-ave-021420",
       "claim": "Une image prouverait qu'Emmanuel Macron, adolescent, était avec Jeffrey Epstein et Bill Clinton à Cannes en 1993.",
