@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-01-flash-20270101-1451-presidentielle-2027-les-deux-tours-avances-aux-11",
+  "at": "2027-01-01T15:22:06.585Z",
+  "kind": "flash",
+  "card": {
+    "kicker": "DATES AVANCÉES",
+    "title": "Présidentielle 2027 : les deux tours passent aux 11 et 25 avril",
+    "line": "Une date limite est fixée pour les procurations.",
+    "cta": "Lis la brève, note les dates"
+  },
+  "text": {
+    "x": "Présidentielle 2027 : les deux tours sont avancés aux 11 et 25 avril. Une date limite est fixée pour les procurations. Tu as déjà noté les dates ?",
+    "linkedin": "Présidentielle 2027 : les deux tours sont avancés aux 11 et 25 avril.\nLe calendrier change, et une date limite est fixée pour les procurations.\n\nL'information est rapportée par franceinfo dans sa couverture de la présidentielle.\n\nPour les électeurs qui ne pourront pas se rendre au bureau de vote, la date limite des procurations devient un repère à noter dès maintenant.\n\nLa brève reprend ces éléments et renvoie vers la source.\n\nDans ton entourage, qui risque de découvrir ces dates au dernier moment ?\n\n#presidentielle2027",
+    "facebook": "Les deux tours de la présidentielle 2027 sont avancés aux 11 et 25 avril, avec une date limite pour les procurations. Le calendrier que tu avais en tête n'est peut-être plus le bon. Tu as déjà prévu comment tu voteras ? Le test est sur çavote.fr",
+    "instagram": "Présidentielle 2027 : les deux tours avancés aux 11 et 25 avril\nLes dates changent.\nUne date limite est fixée pour les procurations.\nSi tu comptes voter par procuration, mieux vaut la connaître.\nLa brève explique ce qui est annoncé.\nLe test est en lien dans la bio.\n\n#presidentielle2027 #procuration #calendrierelectoral"
+  },
+  "target": "/radar#20270101-1451-presidentielle-2027-les-deux-tours-avances-aux-11",
+  "targetLabel": "Lire la brève",
+  "source": {
+    "publisher": "franceinfo (présidentielle)",
+    "url": "https://www.franceinfo.fr/elections/inscription-sur-les-listes-electorales-depot-des-candidatures-jours-de-vote-decouvrez-les-dates-cles-de-l-election-presidentielle-2027_8347166.html",
+    "title": "Inscription sur les listes électorales, dépôt des candidatures, jours de vote... Découvrez les dates clés de l'élection présidentielle 2027",
+    "quote": "",
+    "who": ""
+  }
+}
