@@ -1,0 +1,23 @@
+{
+  "id": "2027-01-01-rendez-vous-eur-01-contre-alliance",
+  "at": "2027-01-01T22:27:00.646Z",
+  "kind": "rendez-vous",
+  "card": {
+    "kicker": "ILS SONT D'ACCORD",
+    "title": "Mélenchon et Le Pen contre plus de décisions confiées à Bruxelles : qui d'autre ?",
+    "line": "Sur 16 candidats à la présidentielle 2027, 10 sont nettement contre, 3 nettement pour.",
+    "duo": [
+      "jean-luc-melenchon",
+      "marine-le-pen"
+    ],
+    "cta": "Vois qui propose quoi"
+  },
+  "text": {
+    "x": "Présidentielle 2027 : Mélenchon et Le Pen disent non à plus de décisions confiées à l'Union européenne. Sur 16 candidats, 10 sont contre, 3 pour. Tu te ranges avec qui ?",
+    "linkedin": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen sont tous les deux nettement contre l'idée de confier davantage de décisions à l'Union européenne.\n\nLa question posée aux candidats : « La France devrait confier davantage de décisions à l’Union européenne. » Sur 16 candidats qui ont pris position, 10 sont nettement contre et 3 nettement pour.\n\nCôté Rassemblement national, Marine Le Pen propose de « Refuser tout transfert de compétences vers l’Union européenne dans les domaines de la défense et de la diplomatie ».\n\nCôté La France insoumise, l'espace programme de la campagne Mélenchon 2027 écrit : « L’Avenir en commun porte comme objectif premier de proposer aux États et peuples européens la rupture concertée avec les traités européens actuels par la restauration de la souveraineté budgétaire ». Le même passage évoque une proposition de Place Publique de transférer une partie de la souveraineté au niveau européen.\n\nDeux familles opposées sur presque tout, un même refus sur ce point. Selon toi, leurs raisons se rejoignent-elles ?\n\n#presidentielle2027",
+    "facebook": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen sont tous les deux nettement contre l'idée de confier davantage de décisions à l'Union européenne. Sur 16 candidats qui ont pris position, 10 sont contre et 3 pour. Tu l'aurais deviné ? Et toi, tu confierais plus de décisions à Bruxelles ou pas ? Le test est sur çavote.fr",
+    "instagram": "Mélenchon et Le Pen d'accord sur l'Europe, vraiment ?\nLa question posée aux candidats à la présidentielle 2027 : la France devrait-elle confier davantage de décisions à l'Union européenne ?\nJean-Luc Mélenchon et Marine Le Pen sont tous les deux nettement contre.\nSur 16 candidats qui ont pris position, 10 sont contre et 3 pour.\nLe Pen écrit : « Refuser tout transfert de compétences vers l’Union européenne dans les domaines de la défense et de la diplomatie »\nQui sont les 3 qui disent oui ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #europe #unioneuropeenne"
+  },
+  "target": "/programmes/europe-et-monde/transfert-de-decisions-a-l-ue",
+  "targetLabel": "Voir qui propose quoi"
+}
