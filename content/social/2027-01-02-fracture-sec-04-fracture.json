@@ -1,0 +1,36 @@
+{
+  "id": "2027-01-02-fracture-sec-04-fracture",
+  "at": "2027-01-02T14:02:36.963Z",
+  "kind": "fracture",
+  "card": {
+    "kicker": "IMMIGRATION : QUI DIT QUOI ?",
+    "title": "Philippe et Le Pen d'accord, Mélenchon contre : réduire l'immigration ?",
+    "line": "Attal, Retailleau, Zemmour d'un côté. Arthaud, Kazib de l'autre. Même question posée à tous.",
+    "yes": [
+      "edouard-philippe",
+      "gabriel-attal",
+      "bruno-retailleau",
+      "david-lisnard",
+      "marine-le-pen",
+      "eric-zemmour",
+      "nicolas-dupont-aignan",
+      "florian-philippot",
+      "xavier-bertrand"
+    ],
+    "no": [
+      "jean-luc-melenchon",
+      "nathalie-arthaud",
+      "anasse-kazib",
+      "selma-labib"
+    ],
+    "cta": "Et toi ? Fais le test"
+  },
+  "text": {
+    "x": "Baisser le nombre d'étrangers autorisés à s'installer en France chaque année : Philippe, Le Pen et Retailleau disent oui. Mélenchon et Arthaud disent non. Tu te ranges avec qui ?",
+    "linkedin": "Édouard Philippe et Marine Le Pen sont d'accord sur un point : le nombre d'étrangers autorisés à s'installer en France chaque année devrait baisser.\n\nSur les 15 candidats qui se sont prononcés sur cette affirmation, 9 sont nettement pour : Édouard Philippe, Gabriel Attal, Bruno Retailleau, David Lisnard, Marine Le Pen, Éric Zemmour, Nicolas Dupont-Aignan, Florian Philippot et Xavier Bertrand.\n\n4 sont nettement contre : Jean-Luc Mélenchon, Nathalie Arthaud, Anasse Kazib et Selma Labib.\n\nLa ligne de fracture ne suit donc pas celle qu'on imagine entre la droite et l'extrême droite, mais sépare un large bloc, du centre à l'extrême droite, de l'extrême gauche et de la gauche radicale.\n\nSur ce sujet, où te place ta propre réponse ?\n\n#presidentielle2027",
+    "facebook": "Baisser le nombre d'étrangers autorisés à s'installer en France chaque année : Philippe, Attal, Retailleau, Le Pen et Zemmour sont pour. Mélenchon, Arthaud et Kazib sont contre. Tu te ranges avec qui ? Le test est sur çavote.fr",
+    "instagram": "Philippe et Le Pen sur la même ligne, Mélenchon à l'opposé\nDoit-on baisser le nombre d'étrangers autorisés à s'installer en France chaque année ?\nNeuf candidats disent oui, dont Attal, Retailleau et Zemmour.\nQuatre disent non, dont Mélenchon et Arthaud.\nEt toi, tu es de quel côté ?\nLe test est en lien dans la bio.\n\n#presidentielle2027 #immigration #titredesejour"
+  },
+  "target": "/test",
+  "targetLabel": "Faire le test"
+}
